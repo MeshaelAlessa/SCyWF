@@ -28,7 +28,18 @@ Open `app/index.html` in a browser. It is a single self-contained file that work
 - **Role score** = sum of the scores of the tasks that SCyWF assigns to that job role (Appendix A).
 - **Ranking incidents:** *Frequency* sorts by count, then severity score. *Severity* sorts by highest severity, then the count at that severity, then severity score.
 
-## Excel model: `excel/SCyWF_Training_Priority_Model.xlsx`
+## Specialty gap model: `excel/SCyWF_Specialty_Gap_Model.xlsx` (current)
+
+Built with `python3 scripts/build_specialty_model.py`, which generates the dummy data in `data/specialty_model/` and builds the workbook.
+The mapping comes from `data/mapping/SCyWF_Mappings_All.xlsx`: each of the 8 incident types, 19 vulnerability types and the ECC-2:2024 controls points to one SCyWF specialty area, with an evidence strength.
+
+- **Record weight** = severity (Low 1, Medium 2, High 4, Critical 8) × evidence strength (Direct 1, Indirect 0.5, description only 0.25).
+  - ECC results use status instead of severity: Not Applied 2, Partially Applied 1, Applied 0, so only gaps count.
+  - Frequency is built in, because every record adds its weight.
+- **Gap index** = the average, over the three sources, of each specialty area's share of that source's score. Incidents, vulnerabilities and ECC weigh the same. The gap index sums to 100% across specialty areas.
+- **Overview:** type an entity code or name, a sector, or `All`. It ranks the 12 SCyWF specialty areas, with the top driver and the SCyWF job roles for each.
+
+## Earlier task-based model: `excel/SCyWF_Training_Priority_Model.xlsx`
 
 A formula-driven workbook. Three data sources: **incidents**, **vulnerability findings** and **NCA ECC compliance results**.
 Each record maps to the SCyWF tasks that, done well, would have **prevented** it. The workbook ranks the tasks an entity,

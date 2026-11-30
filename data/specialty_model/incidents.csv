@@ -1,0 +1,496 @@
+id,entity_code,type,severity,date
+INC-2025-00001,TEL-003,Exploitation of Known Vulnerabilities,Medium,2025-01-04
+INC-2025-00002,UTL-001,Information Gathering,High,2025-01-05
+INC-2025-00003,TEL-002,Data Loss,High,2025-01-06
+INC-2025-00004,UTL-001,Information Gathering,Medium,2025-01-07
+INC-2025-00005,HLT-003,Unauthorised Use of Resources,Medium,2025-01-08
+INC-2025-00006,GOV-005,Exploitation of Known Vulnerabilities,Medium,2025-01-10
+INC-2025-00007,GOV-002,Data Loss,Medium,2025-01-12
+INC-2025-00008,FIN-003,Unauthorised Use of Resources,High,2025-01-15
+INC-2025-00009,GOV-002,Unauthorised Use of Resources,Medium,2025-01-17
+INC-2025-00010,RTL-002,Malicious Code,Medium,2025-01-20
+INC-2025-00011,RTL-003,Leak of Confidential Information,Medium,2025-01-20
+INC-2025-00012,GOV-004,Leak of Confidential Information,Critical,2025-01-21
+INC-2025-00013,GOV-005,Unauthorised Modification of Information,High,2025-01-22
+INC-2025-00014,FIN-003,Information Gathering,Medium,2025-01-24
+INC-2025-00015,ENR-003,Unauthorised Modification of Information,Low,2025-01-26
+INC-2025-00016,TEL-002,Leak of Confidential Information,Critical,2025-01-27
+INC-2025-00017,TRN-001,Unauthorised Modification of Information,Medium,2025-01-27
+INC-2025-00018,ENR-001,Data Loss,Low,2025-01-28
+INC-2025-00019,FIN-004,Social Engineering,Medium,2025-01-28
+INC-2025-00020,RTL-003,Data Loss,High,2025-01-29
+INC-2025-00021,TEL-001,Data Loss,Critical,2025-02-01
+INC-2025-00022,UTL-002,Unauthorised Modification of Information,Medium,2025-02-03
+INC-2025-00023,UTL-002,Unauthorised Use of Resources,High,2025-02-03
+INC-2025-00024,ENR-002,Social Engineering,Critical,2025-02-05
+INC-2025-00025,EDU-001,Data Loss,Low,2025-02-06
+INC-2025-00026,EDU-003,Data Loss,Critical,2025-02-06
+INC-2025-00027,GOV-006,Unauthorised Modification of Information,High,2025-02-06
+INC-2025-00028,HLT-001,Data Loss,High,2025-02-06
+INC-2025-00029,UTL-002,Unauthorised Use of Resources,High,2025-02-06
+INC-2025-00030,EDU-002,Data Loss,High,2025-02-08
+INC-2025-00031,GOV-004,Unauthorised Modification of Information,Medium,2025-02-08
+INC-2025-00032,RTL-002,Unauthorised Use of Resources,Critical,2025-02-10
+INC-2025-00033,TEL-003,Exploitation of Known Vulnerabilities,Critical,2025-02-10
+INC-2025-00034,ENR-001,Social Engineering,Low,2025-02-11
+INC-2025-00035,GOV-005,Leak of Confidential Information,High,2025-02-13
+INC-2025-00036,TRN-001,Data Loss,Medium,2025-02-13
+INC-2025-00037,EDU-003,Malicious Code,Critical,2025-02-14
+INC-2025-00038,EDU-002,Leak of Confidential Information,High,2025-02-16
+INC-2025-00039,GOV-001,Unauthorised Modification of Information,Low,2025-02-20
+INC-2025-00040,UTL-001,Leak of Confidential Information,High,2025-02-20
+INC-2025-00041,GOV-005,Leak of Confidential Information,Critical,2025-02-23
+INC-2025-00042,HLT-002,Social Engineering,Low,2025-02-25
+INC-2025-00043,GOV-002,Information Gathering,Medium,2025-03-01
+INC-2025-00044,TEL-003,Exploitation of Known Vulnerabilities,Low,2025-03-03
+INC-2025-00045,TEL-001,Information Gathering,Medium,2025-03-05
+INC-2025-00046,HLT-001,Data Loss,Critical,2025-03-06
+INC-2025-00047,ENR-001,Data Loss,High,2025-03-07
+INC-2025-00048,FIN-003,Exploitation of Known Vulnerabilities,Low,2025-03-07
+INC-2025-00049,HLT-002,Exploitation of Known Vulnerabilities,Medium,2025-03-07
+INC-2025-00050,TRN-002,Unauthorised Use of Resources,Medium,2025-03-07
+INC-2025-00051,EDU-003,Malicious Code,Low,2025-03-09
+INC-2025-00052,GOV-004,Exploitation of Known Vulnerabilities,Medium,2025-03-11
+INC-2025-00053,EDU-001,Social Engineering,High,2025-03-13
+INC-2025-00054,RTL-002,Social Engineering,Critical,2025-03-14
+INC-2025-00055,TEL-001,Exploitation of Known Vulnerabilities,High,2025-03-14
+INC-2025-00056,GOV-006,Social Engineering,High,2025-03-16
+INC-2025-00057,HLT-001,Unauthorised Use of Resources,Medium,2025-03-16
+INC-2025-00058,EDU-003,Unauthorised Use of Resources,Medium,2025-03-18
+INC-2025-00059,FIN-003,Unauthorised Use of Resources,High,2025-03-19
+INC-2025-00060,FIN-003,Data Loss,Medium,2025-03-19
+INC-2025-00061,EDU-001,Social Engineering,Critical,2025-03-20
+INC-2025-00062,GOV-001,Unauthorised Use of Resources,Low,2025-03-24
+INC-2025-00063,TRN-002,Unauthorised Modification of Information,High,2025-03-27
+INC-2025-00064,HLT-003,Exploitation of Known Vulnerabilities,High,2025-03-28
+INC-2025-00065,FIN-004,Information Gathering,Low,2025-03-30
+INC-2025-00066,GOV-001,Unauthorised Use of Resources,High,2025-04-02
+INC-2025-00067,RTL-001,Unauthorised Use of Resources,Medium,2025-04-02
+INC-2025-00068,UTL-001,Unauthorised Modification of Information,Medium,2025-04-02
+INC-2025-00069,ENR-002,Unauthorised Use of Resources,High,2025-04-03
+INC-2025-00070,EDU-003,Exploitation of Known Vulnerabilities,Low,2025-04-08
+INC-2025-00071,GOV-001,Exploitation of Known Vulnerabilities,Medium,2025-04-16
+INC-2025-00072,ENR-002,Data Loss,Critical,2025-04-18
+INC-2025-00073,GOV-006,Exploitation of Known Vulnerabilities,Low,2025-04-18
+INC-2025-00074,TRN-002,Information Gathering,Medium,2025-04-18
+INC-2025-00075,UTL-002,Malicious Code,Medium,2025-04-18
+INC-2025-00076,UTL-003,Unauthorised Use of Resources,Low,2025-04-21
+INC-2025-00077,UTL-001,Unauthorised Modification of Information,Low,2025-04-22
+INC-2025-00078,TEL-003,Malicious Code,Critical,2025-04-24
+INC-2025-00079,ENR-001,Data Loss,High,2025-04-26
+INC-2025-00080,TRN-001,Unauthorised Modification of Information,Medium,2025-04-26
+INC-2025-00081,FIN-002,Unauthorised Modification of Information,Medium,2025-04-27
+INC-2025-00082,RTL-003,Data Loss,Critical,2025-04-28
+INC-2025-00083,GOV-001,Exploitation of Known Vulnerabilities,High,2025-04-30
+INC-2025-00084,UTL-002,Data Loss,High,2025-04-30
+INC-2025-00085,RTL-003,Information Gathering,High,2025-05-01
+INC-2025-00086,HLT-002,Unauthorised Use of Resources,Medium,2025-05-03
+INC-2025-00087,GOV-005,Exploitation of Known Vulnerabilities,Medium,2025-05-04
+INC-2025-00088,HLT-003,Leak of Confidential Information,Critical,2025-05-04
+INC-2025-00089,TRN-001,Unauthorised Use of Resources,Critical,2025-05-04
+INC-2025-00090,UTL-002,Unauthorised Use of Resources,High,2025-05-04
+INC-2025-00091,GOV-001,Unauthorised Use of Resources,Medium,2025-05-05
+INC-2025-00092,ENR-002,Social Engineering,Critical,2025-05-06
+INC-2025-00093,EDU-003,Social Engineering,High,2025-05-10
+INC-2025-00094,UTL-002,Information Gathering,Medium,2025-05-12
+INC-2025-00095,EDU-002,Exploitation of Known Vulnerabilities,High,2025-05-15
+INC-2025-00096,FIN-004,Unauthorised Use of Resources,Medium,2025-05-15
+INC-2025-00097,EDU-002,Data Loss,Medium,2025-05-17
+INC-2025-00098,FIN-001,Unauthorised Use of Resources,Medium,2025-05-17
+INC-2025-00099,HLT-001,Exploitation of Known Vulnerabilities,Medium,2025-05-17
+INC-2025-00100,TEL-002,Data Loss,High,2025-05-17
+INC-2025-00101,EDU-001,Social Engineering,High,2025-05-21
+INC-2025-00102,EDU-001,Information Gathering,Critical,2025-05-21
+INC-2025-00103,RTL-001,Unauthorised Use of Resources,Low,2025-05-22
+INC-2025-00104,FIN-004,Unauthorised Modification of Information,Critical,2025-05-23
+INC-2025-00105,HLT-002,Unauthorised Modification of Information,High,2025-05-23
+INC-2025-00106,RTL-001,Malicious Code,High,2025-05-23
+INC-2025-00107,UTL-001,Leak of Confidential Information,High,2025-05-25
+INC-2025-00108,GOV-001,Exploitation of Known Vulnerabilities,Medium,2025-05-26
+INC-2025-00109,TEL-001,Social Engineering,Medium,2025-05-26
+INC-2025-00110,ENR-001,Data Loss,High,2025-05-27
+INC-2025-00111,FIN-001,Unauthorised Use of Resources,Low,2025-05-29
+INC-2025-00112,TEL-003,Exploitation of Known Vulnerabilities,High,2025-05-29
+INC-2025-00113,TEL-003,Unauthorised Modification of Information,Medium,2025-05-29
+INC-2025-00114,FIN-002,Social Engineering,Low,2025-05-30
+INC-2025-00115,GOV-005,Unauthorised Modification of Information,Low,2025-05-30
+INC-2025-00116,TRN-002,Social Engineering,Medium,2025-06-02
+INC-2025-00117,EDU-003,Malicious Code,Medium,2025-06-04
+INC-2025-00118,GOV-002,Exploitation of Known Vulnerabilities,High,2025-06-04
+INC-2025-00119,GOV-004,Data Loss,Medium,2025-06-04
+INC-2025-00120,HLT-001,Data Loss,Critical,2025-06-10
+INC-2025-00121,TRN-001,Data Loss,Critical,2025-06-10
+INC-2025-00122,TEL-002,Data Loss,High,2025-06-14
+INC-2025-00123,TEL-003,Unauthorised Modification of Information,High,2025-06-15
+INC-2025-00124,UTL-001,Malicious Code,High,2025-06-18
+INC-2025-00125,GOV-004,Unauthorised Modification of Information,Medium,2025-06-22
+INC-2025-00126,FIN-002,Data Loss,High,2025-06-24
+INC-2025-00127,FIN-003,Unauthorised Use of Resources,Medium,2025-06-24
+INC-2025-00128,GOV-003,Unauthorised Use of Resources,Low,2025-06-24
+INC-2025-00129,FIN-002,Unauthorised Modification of Information,Medium,2025-06-27
+INC-2025-00130,HLT-003,Information Gathering,Medium,2025-07-04
+INC-2025-00131,RTL-003,Data Loss,Low,2025-07-04
+INC-2025-00132,UTL-002,Malicious Code,High,2025-07-04
+INC-2025-00133,UTL-002,Data Loss,Medium,2025-07-04
+INC-2025-00134,TEL-003,Unauthorised Modification of Information,Medium,2025-07-05
+INC-2025-00135,UTL-002,Exploitation of Known Vulnerabilities,Critical,2025-07-06
+INC-2025-00136,GOV-002,Information Gathering,High,2025-07-07
+INC-2025-00137,HLT-003,Leak of Confidential Information,Medium,2025-07-08
+INC-2025-00138,HLT-004,Data Loss,Low,2025-07-09
+INC-2025-00139,TEL-001,Data Loss,High,2025-07-10
+INC-2025-00140,UTL-003,Leak of Confidential Information,High,2025-07-10
+INC-2025-00141,EDU-003,Social Engineering,Medium,2025-07-12
+INC-2025-00142,HLT-002,Unauthorised Use of Resources,Medium,2025-07-12
+INC-2025-00143,TRN-003,Social Engineering,Medium,2025-07-13
+INC-2025-00144,UTL-002,Unauthorised Use of Resources,Medium,2025-07-18
+INC-2025-00145,FIN-003,Information Gathering,Medium,2025-07-20
+INC-2025-00146,TRN-002,Unauthorised Use of Resources,Medium,2025-07-22
+INC-2025-00147,EDU-001,Information Gathering,High,2025-07-23
+INC-2025-00148,ENR-001,Unauthorised Modification of Information,Critical,2025-07-23
+INC-2025-00149,UTL-003,Data Loss,High,2025-07-24
+INC-2025-00150,GOV-002,Unauthorised Modification of Information,Medium,2025-07-25
+INC-2025-00151,HLT-003,Leak of Confidential Information,Critical,2025-07-25
+INC-2025-00152,EDU-003,Malicious Code,Medium,2025-07-26
+INC-2025-00153,ENR-002,Social Engineering,Medium,2025-07-27
+INC-2025-00154,FIN-003,Data Loss,Low,2025-07-28
+INC-2025-00155,EDU-002,Information Gathering,High,2025-07-29
+INC-2025-00156,GOV-004,Leak of Confidential Information,Medium,2025-07-29
+INC-2025-00157,UTL-003,Malicious Code,Medium,2025-07-29
+INC-2025-00158,EDU-002,Leak of Confidential Information,High,2025-07-31
+INC-2025-00159,RTL-003,Leak of Confidential Information,Critical,2025-07-31
+INC-2025-00160,EDU-003,Data Loss,Critical,2025-08-01
+INC-2025-00161,TRN-002,Unauthorised Modification of Information,Critical,2025-08-02
+INC-2025-00162,RTL-002,Malicious Code,Medium,2025-08-03
+INC-2025-00163,GOV-003,Data Loss,Low,2025-08-05
+INC-2025-00164,TEL-003,Data Loss,High,2025-08-07
+INC-2025-00165,FIN-004,Malicious Code,Critical,2025-08-11
+INC-2025-00166,TEL-003,Data Loss,Critical,2025-08-11
+INC-2025-00167,TEL-003,Exploitation of Known Vulnerabilities,High,2025-08-12
+INC-2025-00168,UTL-001,Information Gathering,Medium,2025-08-14
+INC-2025-00169,FIN-004,Social Engineering,High,2025-08-15
+INC-2025-00170,ENR-003,Leak of Confidential Information,Medium,2025-08-19
+INC-2025-00171,TRN-001,Information Gathering,High,2025-08-20
+INC-2025-00172,RTL-001,Data Loss,Medium,2025-08-21
+INC-2025-00173,RTL-003,Social Engineering,Medium,2025-08-24
+INC-2025-00174,EDU-002,Exploitation of Known Vulnerabilities,Critical,2025-08-25
+INC-2025-00175,FIN-003,Unauthorised Use of Resources,Medium,2025-08-27
+INC-2025-00176,GOV-002,Data Loss,Medium,2025-08-27
+INC-2025-00177,HLT-003,Information Gathering,High,2025-08-29
+INC-2025-00178,UTL-003,Unauthorised Modification of Information,Medium,2025-08-29
+INC-2025-00179,ENR-001,Social Engineering,High,2025-08-30
+INC-2025-00180,ENR-001,Social Engineering,Medium,2025-08-30
+INC-2025-00181,ENR-002,Social Engineering,High,2025-08-30
+INC-2025-00182,EDU-002,Malicious Code,Medium,2025-09-02
+INC-2025-00183,GOV-005,Exploitation of Known Vulnerabilities,Medium,2025-09-06
+INC-2025-00184,RTL-003,Leak of Confidential Information,Low,2025-09-06
+INC-2025-00185,TRN-002,Data Loss,High,2025-09-07
+INC-2025-00186,FIN-003,Unauthorised Use of Resources,High,2025-09-09
+INC-2025-00187,RTL-001,Unauthorised Use of Resources,Critical,2025-09-12
+INC-2025-00188,ENR-001,Data Loss,Low,2025-09-14
+INC-2025-00189,GOV-004,Exploitation of Known Vulnerabilities,High,2025-09-14
+INC-2025-00190,ENR-002,Malicious Code,Critical,2025-09-15
+INC-2025-00191,GOV-001,Unauthorised Use of Resources,Medium,2025-09-15
+INC-2025-00192,GOV-002,Data Loss,Medium,2025-09-19
+INC-2025-00193,GOV-003,Unauthorised Use of Resources,High,2025-09-21
+INC-2025-00194,EDU-004,Leak of Confidential Information,High,2025-09-22
+INC-2025-00195,ENR-003,Unauthorised Modification of Information,High,2025-09-23
+INC-2025-00196,TRN-002,Leak of Confidential Information,Critical,2025-09-23
+INC-2025-00197,FIN-002,Social Engineering,Critical,2025-09-25
+INC-2025-00198,HLT-002,Malicious Code,Critical,2025-09-25
+INC-2025-00199,GOV-002,Social Engineering,Medium,2025-09-28
+INC-2025-00200,TEL-001,Exploitation of Known Vulnerabilities,High,2025-09-30
+INC-2025-00201,TRN-001,Information Gathering,Critical,2025-10-03
+INC-2025-00202,FIN-004,Malicious Code,High,2025-10-04
+INC-2025-00203,GOV-006,Social Engineering,Critical,2025-10-04
+INC-2025-00204,RTL-001,Unauthorised Use of Resources,Medium,2025-10-04
+INC-2025-00205,TRN-001,Unauthorised Modification of Information,Medium,2025-10-05
+INC-2025-00206,FIN-004,Malicious Code,Medium,2025-10-07
+INC-2025-00207,EDU-001,Social Engineering,High,2025-10-12
+INC-2025-00208,GOV-005,Leak of Confidential Information,High,2025-10-12
+INC-2025-00209,TEL-003,Unauthorised Use of Resources,Low,2025-10-18
+INC-2025-00210,RTL-003,Data Loss,Medium,2025-10-19
+INC-2025-00211,TEL-003,Unauthorised Modification of Information,Low,2025-10-21
+INC-2025-00212,HLT-003,Malicious Code,Medium,2025-10-22
+INC-2025-00213,HLT-001,Unauthorised Use of Resources,High,2025-10-24
+INC-2025-00214,TRN-002,Leak of Confidential Information,Low,2025-10-24
+INC-2025-00215,TEL-001,Social Engineering,Medium,2025-10-25
+INC-2025-00216,EDU-001,Information Gathering,Critical,2025-10-26
+INC-2025-00217,TEL-003,Exploitation of Known Vulnerabilities,Critical,2025-10-28
+INC-2025-00218,FIN-004,Social Engineering,High,2025-10-29
+INC-2025-00219,FIN-003,Unauthorised Modification of Information,Low,2025-10-30
+INC-2025-00220,FIN-004,Leak of Confidential Information,High,2025-11-04
+INC-2025-00221,GOV-004,Exploitation of Known Vulnerabilities,High,2025-11-04
+INC-2025-00222,TEL-003,Unauthorised Use of Resources,High,2025-11-04
+INC-2025-00223,FIN-003,Information Gathering,Medium,2025-11-07
+INC-2025-00224,GOV-004,Information Gathering,High,2025-11-07
+INC-2025-00225,TEL-001,Social Engineering,Low,2025-11-07
+INC-2025-00226,FIN-003,Social Engineering,High,2025-11-10
+INC-2025-00227,HLT-003,Information Gathering,Critical,2025-11-14
+INC-2025-00228,GOV-004,Leak of Confidential Information,High,2025-11-15
+INC-2025-00229,RTL-003,Unauthorised Modification of Information,High,2025-11-16
+INC-2025-00230,FIN-004,Social Engineering,Low,2025-11-19
+INC-2025-00231,RTL-003,Exploitation of Known Vulnerabilities,High,2025-11-19
+INC-2025-00232,TRN-001,Exploitation of Known Vulnerabilities,High,2025-11-20
+INC-2025-00233,ENR-002,Data Loss,Medium,2025-11-21
+INC-2025-00234,ENR-003,Unauthorised Modification of Information,Low,2025-11-24
+INC-2025-00235,TRN-002,Social Engineering,High,2025-11-27
+INC-2025-00236,EDU-002,Information Gathering,Critical,2025-11-29
+INC-2025-00237,GOV-004,Exploitation of Known Vulnerabilities,Low,2025-11-29
+INC-2025-00238,GOV-004,Unauthorised Modification of Information,High,2025-11-30
+INC-2025-00239,TRN-001,Unauthorised Modification of Information,High,2025-11-30
+INC-2025-00240,TEL-003,Unauthorised Modification of Information,Medium,2025-12-04
+INC-2025-00241,UTL-002,Unauthorised Modification of Information,Critical,2025-12-05
+INC-2025-00242,ENR-001,Data Loss,Medium,2025-12-06
+INC-2025-00243,TRN-002,Leak of Confidential Information,High,2025-12-08
+INC-2025-00244,GOV-005,Exploitation of Known Vulnerabilities,High,2025-12-09
+INC-2025-00245,TEL-001,Information Gathering,Low,2025-12-10
+INC-2025-00246,HLT-002,Exploitation of Known Vulnerabilities,Medium,2025-12-12
+INC-2025-00247,ENR-001,Social Engineering,Medium,2025-12-14
+INC-2025-00248,EDU-002,Data Loss,Low,2025-12-15
+INC-2025-00249,HLT-002,Social Engineering,Medium,2025-12-15
+INC-2025-00250,RTL-001,Social Engineering,High,2025-12-15
+INC-2025-00251,ENR-002,Data Loss,High,2025-12-17
+INC-2025-00252,GOV-004,Unauthorised Use of Resources,Critical,2025-12-17
+INC-2025-00253,EDU-002,Social Engineering,Low,2025-12-18
+INC-2025-00254,EDU-002,Unauthorised Use of Resources,Low,2025-12-19
+INC-2025-00255,ENR-002,Malicious Code,High,2025-12-19
+INC-2025-00256,FIN-003,Information Gathering,Low,2025-12-23
+INC-2025-00257,TRN-003,Malicious Code,High,2025-12-23
+INC-2025-00258,FIN-003,Information Gathering,High,2025-12-25
+INC-2025-00259,FIN-004,Malicious Code,High,2025-12-28
+INC-2025-00260,GOV-005,Information Gathering,High,2025-12-31
+INC-2025-00261,TEL-002,Exploitation of Known Vulnerabilities,Medium,2025-12-31
+INC-2026-00262,GOV-001,Data Loss,Critical,2026-01-01
+INC-2026-00263,FIN-004,Leak of Confidential Information,Low,2026-01-03
+INC-2026-00264,FIN-004,Malicious Code,Medium,2026-01-04
+INC-2026-00265,HLT-002,Information Gathering,High,2026-01-04
+INC-2026-00266,TEL-003,Unauthorised Modification of Information,High,2026-01-04
+INC-2026-00267,UTL-001,Unauthorised Modification of Information,Critical,2026-01-06
+INC-2026-00268,GOV-003,Unauthorised Use of Resources,Medium,2026-01-07
+INC-2026-00269,GOV-005,Social Engineering,High,2026-01-07
+INC-2026-00270,UTL-003,Data Loss,Critical,2026-01-07
+INC-2026-00271,UTL-001,Leak of Confidential Information,High,2026-01-10
+INC-2026-00272,GOV-001,Information Gathering,High,2026-01-13
+INC-2026-00273,UTL-002,Data Loss,Critical,2026-01-15
+INC-2026-00274,EDU-003,Malicious Code,Critical,2026-01-16
+INC-2026-00275,FIN-001,Leak of Confidential Information,Medium,2026-01-18
+INC-2026-00276,EDU-001,Malicious Code,High,2026-01-22
+INC-2026-00277,UTL-003,Information Gathering,Medium,2026-01-22
+INC-2026-00278,FIN-001,Unauthorised Use of Resources,Medium,2026-01-23
+INC-2026-00279,GOV-004,Exploitation of Known Vulnerabilities,Medium,2026-01-23
+INC-2026-00280,UTL-002,Exploitation of Known Vulnerabilities,High,2026-01-23
+INC-2026-00281,ENR-002,Data Loss,High,2026-01-25
+INC-2026-00282,EDU-001,Data Loss,Critical,2026-01-26
+INC-2026-00283,RTL-003,Unauthorised Modification of Information,Low,2026-01-26
+INC-2026-00284,ENR-002,Unauthorised Modification of Information,Critical,2026-01-27
+INC-2026-00285,TRN-002,Leak of Confidential Information,Medium,2026-01-29
+INC-2026-00286,GOV-004,Data Loss,Low,2026-01-30
+INC-2026-00287,GOV-004,Leak of Confidential Information,Low,2026-01-30
+INC-2026-00288,UTL-001,Leak of Confidential Information,Low,2026-01-30
+INC-2026-00289,EDU-002,Exploitation of Known Vulnerabilities,Medium,2026-01-31
+INC-2026-00290,ENR-001,Social Engineering,Low,2026-01-31
+INC-2026-00291,TRN-002,Unauthorised Modification of Information,High,2026-01-31
+INC-2026-00292,RTL-002,Social Engineering,Medium,2026-02-03
+INC-2026-00293,TRN-001,Unauthorised Modification of Information,High,2026-02-03
+INC-2026-00294,ENR-003,Unauthorised Modification of Information,Low,2026-02-05
+INC-2026-00295,EDU-003,Data Loss,High,2026-02-06
+INC-2026-00296,UTL-002,Unauthorised Use of Resources,Medium,2026-02-07
+INC-2026-00297,EDU-001,Social Engineering,Critical,2026-02-08
+INC-2026-00298,TEL-002,Unauthorised Modification of Information,Low,2026-02-09
+INC-2026-00299,HLT-001,Social Engineering,Medium,2026-02-10
+INC-2026-00300,FIN-001,Information Gathering,Low,2026-02-11
+INC-2026-00301,ENR-001,Data Loss,Medium,2026-02-12
+INC-2026-00302,UTL-001,Data Loss,High,2026-02-12
+INC-2026-00303,GOV-001,Data Loss,Medium,2026-02-13
+INC-2026-00304,GOV-002,Exploitation of Known Vulnerabilities,Critical,2026-02-13
+INC-2026-00305,GOV-005,Unauthorised Modification of Information,Medium,2026-02-17
+INC-2026-00306,UTL-002,Unauthorised Use of Resources,Medium,2026-02-17
+INC-2026-00307,GOV-004,Unauthorised Modification of Information,High,2026-02-18
+INC-2026-00308,TRN-002,Leak of Confidential Information,Critical,2026-02-18
+INC-2026-00309,FIN-003,Information Gathering,Low,2026-02-19
+INC-2026-00310,GOV-006,Data Loss,High,2026-02-21
+INC-2026-00311,TEL-003,Unauthorised Modification of Information,High,2026-02-21
+INC-2026-00312,RTL-001,Unauthorised Modification of Information,Low,2026-02-23
+INC-2026-00313,FIN-002,Unauthorised Use of Resources,Medium,2026-02-24
+INC-2026-00314,HLT-004,Leak of Confidential Information,Medium,2026-02-24
+INC-2026-00315,EDU-001,Social Engineering,High,2026-02-25
+INC-2026-00316,HLT-002,Unauthorised Modification of Information,Medium,2026-02-26
+INC-2026-00317,RTL-002,Leak of Confidential Information,Low,2026-02-28
+INC-2026-00318,EDU-001,Unauthorised Use of Resources,Medium,2026-03-02
+INC-2026-00319,TEL-002,Information Gathering,Low,2026-03-02
+INC-2026-00320,EDU-003,Information Gathering,High,2026-03-07
+INC-2026-00321,FIN-003,Unauthorised Use of Resources,High,2026-03-08
+INC-2026-00322,GOV-003,Social Engineering,High,2026-03-09
+INC-2026-00323,GOV-003,Social Engineering,Low,2026-03-09
+INC-2026-00324,RTL-001,Unauthorised Use of Resources,Low,2026-03-09
+INC-2026-00325,HLT-004,Unauthorised Modification of Information,Low,2026-03-10
+INC-2026-00326,UTL-001,Unauthorised Use of Resources,High,2026-03-12
+INC-2026-00327,TRN-001,Information Gathering,Low,2026-03-14
+INC-2026-00328,GOV-005,Exploitation of Known Vulnerabilities,Medium,2026-03-16
+INC-2026-00329,HLT-003,Leak of Confidential Information,Critical,2026-03-16
+INC-2026-00330,TEL-001,Leak of Confidential Information,High,2026-03-18
+INC-2026-00331,ENR-002,Data Loss,Critical,2026-03-19
+INC-2026-00332,TEL-001,Social Engineering,Medium,2026-03-22
+INC-2026-00333,FIN-003,Exploitation of Known Vulnerabilities,Medium,2026-03-24
+INC-2026-00334,FIN-001,Information Gathering,Critical,2026-03-27
+INC-2026-00335,FIN-004,Social Engineering,Critical,2026-03-29
+INC-2026-00336,HLT-002,Malicious Code,High,2026-03-30
+INC-2026-00337,GOV-004,Information Gathering,High,2026-03-31
+INC-2026-00338,GOV-004,Exploitation of Known Vulnerabilities,Medium,2026-03-31
+INC-2026-00339,EDU-003,Leak of Confidential Information,High,2026-04-01
+INC-2026-00340,GOV-001,Leak of Confidential Information,High,2026-04-06
+INC-2026-00341,RTL-001,Data Loss,Medium,2026-04-06
+INC-2026-00342,ENR-001,Data Loss,Low,2026-04-07
+INC-2026-00343,UTL-003,Exploitation of Known Vulnerabilities,Low,2026-04-07
+INC-2026-00344,ENR-001,Social Engineering,Low,2026-04-09
+INC-2026-00345,GOV-004,Exploitation of Known Vulnerabilities,Medium,2026-04-09
+INC-2026-00346,EDU-002,Data Loss,High,2026-04-11
+INC-2026-00347,HLT-002,Exploitation of Known Vulnerabilities,Critical,2026-04-12
+INC-2026-00348,GOV-001,Unauthorised Use of Resources,Medium,2026-04-14
+INC-2026-00349,FIN-001,Unauthorised Use of Resources,High,2026-04-15
+INC-2026-00350,GOV-004,Exploitation of Known Vulnerabilities,Low,2026-04-15
+INC-2026-00351,ENR-002,Unauthorised Modification of Information,High,2026-04-18
+INC-2026-00352,TEL-003,Leak of Confidential Information,Medium,2026-04-21
+INC-2026-00353,RTL-002,Exploitation of Known Vulnerabilities,Critical,2026-04-23
+INC-2026-00354,TRN-002,Leak of Confidential Information,Low,2026-04-24
+INC-2026-00355,GOV-004,Data Loss,High,2026-04-26
+INC-2026-00356,FIN-003,Unauthorised Use of Resources,High,2026-04-28
+INC-2026-00357,GOV-003,Social Engineering,Medium,2026-04-28
+INC-2026-00358,GOV-004,Exploitation of Known Vulnerabilities,Medium,2026-04-28
+INC-2026-00359,UTL-002,Data Loss,Medium,2026-04-28
+INC-2026-00360,ENR-001,Leak of Confidential Information,Medium,2026-04-29
+INC-2026-00361,EDU-003,Malicious Code,High,2026-04-30
+INC-2026-00362,ENR-002,Exploitation of Known Vulnerabilities,Critical,2026-05-01
+INC-2026-00363,ENR-001,Malicious Code,High,2026-05-02
+INC-2026-00364,FIN-001,Unauthorised Modification of Information,Low,2026-05-02
+INC-2026-00365,HLT-002,Malicious Code,Medium,2026-05-02
+INC-2026-00366,RTL-003,Malicious Code,Low,2026-05-02
+INC-2026-00367,GOV-001,Unauthorised Modification of Information,Medium,2026-05-06
+INC-2026-00368,TEL-003,Data Loss,High,2026-05-06
+INC-2026-00369,HLT-003,Information Gathering,Medium,2026-05-07
+INC-2026-00370,HLT-003,Leak of Confidential Information,High,2026-05-08
+INC-2026-00371,TEL-003,Leak of Confidential Information,Medium,2026-05-12
+INC-2026-00372,UTL-003,Social Engineering,High,2026-05-12
+INC-2026-00373,FIN-003,Information Gathering,High,2026-05-14
+INC-2026-00374,TRN-002,Malicious Code,High,2026-05-14
+INC-2026-00375,RTL-003,Exploitation of Known Vulnerabilities,Low,2026-05-15
+INC-2026-00376,RTL-003,Exploitation of Known Vulnerabilities,Medium,2026-05-15
+INC-2026-00377,GOV-001,Malicious Code,Critical,2026-05-18
+INC-2026-00378,GOV-005,Leak of Confidential Information,High,2026-05-20
+INC-2026-00379,GOV-003,Social Engineering,High,2026-05-22
+INC-2026-00380,FIN-003,Unauthorised Use of Resources,High,2026-05-23
+INC-2026-00381,ENR-002,Data Loss,Medium,2026-05-24
+INC-2026-00382,HLT-003,Leak of Confidential Information,High,2026-05-24
+INC-2026-00383,UTL-001,Unauthorised Modification of Information,Medium,2026-05-27
+INC-2026-00384,GOV-004,Exploitation of Known Vulnerabilities,Low,2026-05-30
+INC-2026-00385,GOV-003,Leak of Confidential Information,Low,2026-05-31
+INC-2026-00386,TEL-003,Unauthorised Modification of Information,High,2026-05-31
+INC-2026-00387,TRN-001,Unauthorised Modification of Information,Critical,2026-06-02
+INC-2026-00388,FIN-003,Information Gathering,Critical,2026-06-03
+INC-2026-00389,EDU-001,Unauthorised Use of Resources,Low,2026-06-04
+INC-2026-00390,UTL-001,Social Engineering,Medium,2026-06-05
+INC-2026-00391,UTL-003,Malicious Code,Low,2026-06-05
+INC-2026-00392,GOV-001,Exploitation of Known Vulnerabilities,Critical,2026-06-10
+INC-2026-00393,HLT-002,Exploitation of Known Vulnerabilities,Medium,2026-06-10
+INC-2026-00394,GOV-002,Social Engineering,Critical,2026-06-11
+INC-2026-00395,ENR-002,Data Loss,Medium,2026-06-13
+INC-2026-00396,FIN-002,Exploitation of Known Vulnerabilities,Critical,2026-06-16
+INC-2026-00397,UTL-001,Leak of Confidential Information,Low,2026-06-16
+INC-2026-00398,FIN-004,Unauthorised Use of Resources,High,2026-06-17
+INC-2026-00399,GOV-002,Unauthorised Use of Resources,Medium,2026-06-17
+INC-2026-00400,HLT-002,Malicious Code,Medium,2026-06-18
+INC-2026-00401,EDU-003,Unauthorised Use of Resources,High,2026-06-19
+INC-2026-00402,RTL-001,Unauthorised Use of Resources,Critical,2026-06-21
+INC-2026-00403,GOV-001,Exploitation of Known Vulnerabilities,Medium,2026-06-22
+INC-2026-00404,GOV-005,Social Engineering,High,2026-06-25
+INC-2026-00405,HLT-002,Exploitation of Known Vulnerabilities,Medium,2026-06-26
+INC-2026-00406,RTL-002,Social Engineering,High,2026-06-26
+INC-2026-00407,UTL-002,Data Loss,Low,2026-06-26
+INC-2026-00408,EDU-001,Leak of Confidential Information,High,2026-06-27
+INC-2026-00409,TRN-002,Unauthorised Modification of Information,Medium,2026-06-27
+INC-2026-00410,EDU-001,Social Engineering,Critical,2026-06-30
+INC-2026-00411,TRN-001,Unauthorised Modification of Information,High,2026-07-01
+INC-2026-00412,GOV-004,Leak of Confidential Information,Medium,2026-07-04
+INC-2026-00413,RTL-001,Information Gathering,Low,2026-07-04
+INC-2026-00414,TRN-001,Data Loss,High,2026-07-04
+INC-2026-00415,TEL-002,Unauthorised Use of Resources,Medium,2026-07-05
+INC-2026-00416,TEL-002,Data Loss,Critical,2026-07-05
+INC-2026-00417,EDU-003,Social Engineering,Medium,2026-07-06
+INC-2026-00418,TRN-001,Unauthorised Use of Resources,Low,2026-07-06
+INC-2026-00419,UTL-003,Exploitation of Known Vulnerabilities,Low,2026-07-08
+INC-2026-00420,EDU-001,Information Gathering,High,2026-07-09
+INC-2026-00421,FIN-003,Data Loss,Medium,2026-07-09
+INC-2026-00422,GOV-002,Unauthorised Modification of Information,High,2026-07-09
+INC-2026-00423,FIN-001,Unauthorised Use of Resources,Medium,2026-07-12
+INC-2026-00424,HLT-002,Information Gathering,Low,2026-07-14
+INC-2026-00425,EDU-003,Malicious Code,Low,2026-07-15
+INC-2026-00426,EDU-001,Social Engineering,Low,2026-07-16
+INC-2026-00427,ENR-002,Information Gathering,Low,2026-07-16
+INC-2026-00428,EDU-003,Malicious Code,Medium,2026-07-18
+INC-2026-00429,TRN-001,Unauthorised Modification of Information,Medium,2026-07-18
+INC-2026-00430,GOV-002,Unauthorised Modification of Information,High,2026-07-21
+INC-2026-00431,TEL-002,Leak of Confidential Information,Low,2026-07-21
+INC-2026-00432,GOV-005,Social Engineering,Critical,2026-07-23
+INC-2026-00433,GOV-003,Unauthorised Use of Resources,Critical,2026-07-27
+INC-2026-00434,UTL-001,Malicious Code,High,2026-07-27
+INC-2026-00435,TRN-001,Information Gathering,Medium,2026-07-28
+INC-2026-00436,ENR-001,Social Engineering,Low,2026-07-29
+INC-2026-00437,EDU-003,Unauthorised Modification of Information,High,2026-07-31
+INC-2026-00438,HLT-002,Information Gathering,Medium,2026-08-12
+INC-2026-00439,UTL-003,Exploitation of Known Vulnerabilities,Medium,2026-08-12
+INC-2026-00440,GOV-001,Unauthorised Use of Resources,High,2026-08-13
+INC-2026-00441,FIN-003,Data Loss,Medium,2026-08-15
+INC-2026-00442,GOV-001,Leak of Confidential Information,High,2026-08-15
+INC-2026-00443,RTL-002,Data Loss,Medium,2026-08-15
+INC-2026-00444,FIN-004,Data Loss,Medium,2026-08-16
+INC-2026-00445,UTL-002,Unauthorised Use of Resources,High,2026-08-23
+INC-2026-00446,GOV-003,Malicious Code,Low,2026-08-24
+INC-2026-00447,ENR-001,Data Loss,Medium,2026-08-27
+INC-2026-00448,RTL-002,Social Engineering,Low,2026-08-29
+INC-2026-00449,TRN-001,Unauthorised Modification of Information,Medium,2026-09-03
+INC-2026-00450,TRN-001,Unauthorised Modification of Information,High,2026-09-05
+INC-2026-00451,GOV-001,Unauthorised Use of Resources,High,2026-09-07
+INC-2026-00452,TEL-003,Exploitation of Known Vulnerabilities,Low,2026-09-07
+INC-2026-00453,HLT-001,Unauthorised Modification of Information,High,2026-09-11
+INC-2026-00454,TRN-002,Social Engineering,Critical,2026-09-12
+INC-2026-00455,EDU-002,Unauthorised Modification of Information,Medium,2026-09-13
+INC-2026-00456,ENR-001,Information Gathering,High,2026-09-14
+INC-2026-00457,TRN-001,Information Gathering,High,2026-09-15
+INC-2026-00458,TRN-001,Information Gathering,High,2026-09-16
+INC-2026-00459,TRN-001,Information Gathering,Medium,2026-09-17
+INC-2026-00460,EDU-003,Unauthorised Use of Resources,High,2026-09-19
+INC-2026-00461,TEL-003,Unauthorised Modification of Information,Medium,2026-09-19
+INC-2026-00462,TRN-003,Malicious Code,Critical,2026-09-19
+INC-2026-00463,RTL-001,Malicious Code,Critical,2026-09-27
+INC-2026-00464,EDU-003,Unauthorised Use of Resources,Low,2026-09-28
+INC-2026-00465,ENR-002,Social Engineering,Critical,2026-09-29
+INC-2026-00466,RTL-003,Data Loss,Low,2026-09-29
+INC-2026-00467,ENR-002,Data Loss,Low,2026-10-04
+INC-2026-00468,GOV-002,Exploitation of Known Vulnerabilities,Low,2026-10-04
+INC-2026-00469,UTL-002,Unauthorised Modification of Information,Medium,2026-10-06
+INC-2026-00470,EDU-001,Information Gathering,Medium,2026-10-07
+INC-2026-00471,EDU-003,Malicious Code,High,2026-10-07
+INC-2026-00472,GOV-003,Unauthorised Use of Resources,Critical,2026-10-07
+INC-2026-00473,HLT-003,Information Gathering,Medium,2026-10-07
+INC-2026-00474,TRN-001,Information Gathering,Medium,2026-10-08
+INC-2026-00475,ENR-002,Data Loss,High,2026-10-09
+INC-2026-00476,FIN-001,Malicious Code,Medium,2026-10-11
+INC-2026-00477,HLT-002,Exploitation of Known Vulnerabilities,Low,2026-10-11
+INC-2026-00478,FIN-003,Data Loss,Medium,2026-10-13
+INC-2026-00479,GOV-005,Leak of Confidential Information,High,2026-10-14
+INC-2026-00480,UTL-003,Data Loss,Medium,2026-10-14
+INC-2026-00481,EDU-003,Data Loss,High,2026-10-15
+INC-2026-00482,EDU-002,Unauthorised Use of Resources,Critical,2026-10-16
+INC-2026-00483,TEL-003,Exploitation of Known Vulnerabilities,Low,2026-10-17
+INC-2026-00484,HLT-002,Social Engineering,High,2026-10-18
+INC-2026-00485,EDU-003,Malicious Code,Medium,2026-10-21
+INC-2026-00486,FIN-001,Social Engineering,High,2026-10-25
+INC-2026-00487,EDU-001,Unauthorised Modification of Information,Medium,2026-10-26
+INC-2026-00488,EDU-002,Unauthorised Use of Resources,Medium,2026-10-26
+INC-2026-00489,HLT-002,Information Gathering,Medium,2026-10-26
+INC-2026-00490,EDU-004,Information Gathering,High,2026-10-29
+INC-2026-00491,EDU-001,Unauthorised Modification of Information,Low,2026-10-30
+INC-2026-00492,TEL-002,Data Loss,Medium,2026-10-31
+INC-2026-00493,EDU-001,Leak of Confidential Information,Low,2026-11-01
+INC-2026-00494,ENR-002,Social Engineering,High,2026-11-01
+INC-2026-00495,FIN-001,Information Gathering,High,2026-11-01

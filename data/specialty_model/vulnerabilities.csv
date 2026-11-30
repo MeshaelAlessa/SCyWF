@@ -1,0 +1,1125 @@
+id,entity_code,type,severity,date
+VUL-2025-00001,EDU-002,Secure system,Medium,2025-01-01
+VUL-2025-00002,GOV-005,Insufficient Technical Documentation,High,2025-01-01
+VUL-2025-00003,FIN-002,Error handling,Medium,2025-01-04
+VUL-2025-00004,HLT-001,Insufficient Technical Documentation,Medium,2025-01-04
+VUL-2025-00005,HLT-002,Patch management,High,2025-01-04
+VUL-2025-00006,ENR-002,Hardware security,High,2025-01-06
+VUL-2025-00007,ENR-001,Improper security control implementation,Critical,2025-01-08
+VUL-2025-00008,ENR-001,System configuration,Low,2025-01-08
+VUL-2025-00009,ENR-003,Cryptography,Medium,2025-01-08
+VUL-2025-00010,GOV-005,Access control,Medium,2025-01-08
+VUL-2025-00011,HLT-002,Insufficient Technical Documentation,Medium,2025-01-08
+VUL-2025-00012,RTL-001,Access control,High,2025-01-09
+VUL-2025-00013,UTL-002,Improper segmentation and segregation,High,2025-01-09
+VUL-2025-00014,GOV-002,Encryption,High,2025-01-10
+VUL-2025-00015,UTL-003,System configuration,Low,2025-01-10
+VUL-2025-00016,ENR-003,Authentication and authorization,Low,2025-01-11
+VUL-2025-00017,FIN-001,Injections,Medium,2025-01-12
+VUL-2025-00018,HLT-002,Injections,Medium,2025-01-12
+VUL-2025-00019,ENR-001,Business continuity,Medium,2025-01-13
+VUL-2025-00020,GOV-002,Missing security control,Medium,2025-01-13
+VUL-2025-00021,UTL-002,Secure system,High,2025-01-13
+VUL-2025-00022,HLT-002,Hardware security,Critical,2025-01-14
+VUL-2025-00023,TRN-001,Business continuity,High,2025-01-14
+VUL-2025-00024,GOV-001,Injections,Low,2025-01-15
+VUL-2025-00025,HLT-001,Hardware security,Critical,2025-01-16
+VUL-2025-00026,RTL-003,Missing security control,Low,2025-01-16
+VUL-2025-00027,TEL-003,Authentication and authorization,Low,2025-01-16
+VUL-2025-00028,EDU-004,Lack of high availability,Medium,2025-01-18
+VUL-2025-00029,TRN-001,Encryption,High,2025-01-18
+VUL-2025-00030,TRN-001,Improper hierarchical design,Medium,2025-01-18
+VUL-2025-00031,EDU-001,Missing security control,Medium,2025-01-19
+VUL-2025-00032,GOV-002,Lack of high availability,Critical,2025-01-19
+VUL-2025-00033,GOV-005,Access control,Low,2025-01-19
+VUL-2025-00034,RTL-001,Improper Session Management,High,2025-01-19
+VUL-2025-00035,EDU-002,Improper Session Management,High,2025-01-20
+VUL-2025-00036,GOV-005,Patch management,High,2025-01-20
+VUL-2025-00037,TRN-001,Business continuity,High,2025-01-20
+VUL-2025-00038,ENR-001,Missing security control,Medium,2025-01-21
+VUL-2025-00039,GOV-001,Improper segmentation and segregation,High,2025-01-21
+VUL-2025-00040,HLT-002,Lack of high availability,Medium,2025-01-21
+VUL-2025-00041,HLT-004,Authentication and authorization,Critical,2025-01-21
+VUL-2025-00042,EDU-001,Improper segmentation and segregation,High,2025-01-22
+VUL-2025-00043,GOV-004,Secure system,Low,2025-01-22
+VUL-2025-00044,RTL-002,Authentication and authorization,High,2025-01-22
+VUL-2025-00045,GOV-005,Secure system,Critical,2025-01-24
+VUL-2025-00046,HLT-004,Improper segmentation and segregation,High,2025-01-24
+VUL-2025-00047,TRN-003,Improper hierarchical design,Critical,2025-01-24
+VUL-2025-00048,UTL-001,System configuration,Medium,2025-01-24
+VUL-2025-00049,HLT-003,System configuration,Medium,2025-01-26
+VUL-2025-00050,RTL-001,Secure system,Medium,2025-01-26
+VUL-2025-00051,GOV-001,Improper Session Management,Critical,2025-01-27
+VUL-2025-00052,ENR-001,Improper security control implementation,Medium,2025-01-28
+VUL-2025-00053,FIN-001,Secure system,Medium,2025-01-28
+VUL-2025-00054,TRN-003,Lack of high availability,High,2025-01-28
+VUL-2025-00055,GOV-002,Encryption,Low,2025-01-30
+VUL-2025-00056,GOV-004,Patch management,Medium,2025-01-30
+VUL-2025-00057,HLT-001,Hardware security,Medium,2025-01-30
+VUL-2025-00058,TRN-001,Insufficient Technical Documentation,Medium,2025-01-30
+VUL-2025-00059,TRN-003,Secure system,High,2025-01-30
+VUL-2025-00060,GOV-004,Lack of high availability,Low,2025-02-01
+VUL-2025-00061,HLT-003,Patch management,Critical,2025-02-01
+VUL-2025-00062,HLT-004,Access control,Critical,2025-02-01
+VUL-2025-00063,UTL-001,Insufficient Technical Documentation,Low,2025-02-01
+VUL-2025-00064,UTL-003,Lack of high availability,Critical,2025-02-01
+VUL-2025-00065,HLT-004,Patch management,Medium,2025-02-02
+VUL-2025-00066,HLT-003,Logging,Medium,2025-02-03
+VUL-2025-00067,EDU-001,Logging,Low,2025-02-04
+VUL-2025-00068,GOV-001,Patch management,High,2025-02-04
+VUL-2025-00069,FIN-003,Injections,Medium,2025-02-06
+VUL-2025-00070,TRN-002,Hardware security,Medium,2025-02-06
+VUL-2025-00071,ENR-002,Authentication and authorization,High,2025-02-07
+VUL-2025-00072,GOV-005,Improper security control implementation,Low,2025-02-07
+VUL-2025-00073,TRN-003,System configuration,Medium,2025-02-07
+VUL-2025-00074,TEL-002,Authentication and authorization,Critical,2025-02-08
+VUL-2025-00075,GOV-005,Injections,Critical,2025-02-09
+VUL-2025-00076,TRN-002,Encryption,Medium,2025-02-10
+VUL-2025-00077,TRN-002,Hardware security,High,2025-02-10
+VUL-2025-00078,UTL-001,Business continuity,Medium,2025-02-10
+VUL-2025-00079,GOV-002,Encryption,Medium,2025-02-12
+VUL-2025-00080,GOV-003,Improper segmentation and segregation,Low,2025-02-12
+VUL-2025-00081,GOV-003,Secure system,Medium,2025-02-12
+VUL-2025-00082,EDU-001,Improper Session Management,High,2025-02-13
+VUL-2025-00083,ENR-002,Access control,Low,2025-02-13
+VUL-2025-00084,GOV-005,Business continuity,Critical,2025-02-13
+VUL-2025-00085,EDU-002,Cryptography,Low,2025-02-15
+VUL-2025-00086,GOV-005,Insufficient Technical Documentation,Medium,2025-02-15
+VUL-2025-00087,EDU-001,Improper Session Management,Low,2025-02-17
+VUL-2025-00088,GOV-003,Missing security control,Medium,2025-02-17
+VUL-2025-00089,HLT-001,Improper security control implementation,Medium,2025-02-17
+VUL-2025-00090,GOV-004,Injections,Low,2025-02-18
+VUL-2025-00091,HLT-003,Secure system,Medium,2025-02-18
+VUL-2025-00092,TRN-002,Improper Session Management,High,2025-02-18
+VUL-2025-00093,FIN-001,Logging,Medium,2025-02-19
+VUL-2025-00094,GOV-001,Access control,Medium,2025-02-19
+VUL-2025-00095,TRN-002,Insufficient Technical Documentation,Medium,2025-02-19
+VUL-2025-00096,UTL-002,Missing security control,Critical,2025-02-19
+VUL-2025-00097,HLT-001,Injections,High,2025-02-20
+VUL-2025-00098,RTL-001,Injections,Medium,2025-02-20
+VUL-2025-00099,GOV-005,Missing security control,Low,2025-02-22
+VUL-2025-00100,UTL-001,Authentication and authorization,High,2025-02-23
+VUL-2025-00101,RTL-001,Improper segmentation and segregation,Medium,2025-02-24
+VUL-2025-00102,GOV-004,Missing security control,Medium,2025-02-25
+VUL-2025-00103,RTL-002,Authentication and authorization,Low,2025-02-25
+VUL-2025-00104,TRN-001,Missing security control,Low,2025-02-26
+VUL-2025-00105,TRN-002,Hardware security,Critical,2025-02-26
+VUL-2025-00106,UTL-003,Improper hierarchical design,High,2025-02-26
+VUL-2025-00107,TEL-001,Improper security control implementation,High,2025-02-27
+VUL-2025-00108,ENR-001,Injections,Medium,2025-03-01
+VUL-2025-00109,ENR-002,System configuration,Low,2025-03-01
+VUL-2025-00110,FIN-002,Hardware security,Medium,2025-03-01
+VUL-2025-00111,EDU-002,Encryption,Critical,2025-03-02
+VUL-2025-00112,HLT-004,Improper Session Management,Medium,2025-03-02
+VUL-2025-00113,UTL-003,System configuration,Critical,2025-03-02
+VUL-2025-00114,EDU-004,Lack of high availability,Low,2025-03-03
+VUL-2025-00115,ENR-003,Hardware security,High,2025-03-03
+VUL-2025-00116,HLT-004,Improper security control implementation,Critical,2025-03-04
+VUL-2025-00117,GOV-004,Secure system,Medium,2025-03-06
+VUL-2025-00118,RTL-001,Error handling,High,2025-03-06
+VUL-2025-00119,GOV-002,Logging,High,2025-03-07
+VUL-2025-00120,TRN-001,System configuration,Low,2025-03-07
+VUL-2025-00121,FIN-003,Lack of high availability,High,2025-03-08
+VUL-2025-00122,GOV-004,Secure system,Low,2025-03-09
+VUL-2025-00123,HLT-004,Injections,Medium,2025-03-11
+VUL-2025-00124,TEL-001,Improper segmentation and segregation,Critical,2025-03-11
+VUL-2025-00125,GOV-004,Lack of high availability,Medium,2025-03-12
+VUL-2025-00126,EDU-001,Improper hierarchical design,High,2025-03-13
+VUL-2025-00127,HLT-002,Injections,Medium,2025-03-13
+VUL-2025-00128,ENR-002,System configuration,Critical,2025-03-14
+VUL-2025-00129,FIN-002,Business continuity,Medium,2025-03-14
+VUL-2025-00130,UTL-003,Logging,High,2025-03-14
+VUL-2025-00131,FIN-002,Improper hierarchical design,Low,2025-03-15
+VUL-2025-00132,UTL-003,Logging,High,2025-03-15
+VUL-2025-00133,GOV-002,System configuration,Medium,2025-03-16
+VUL-2025-00134,RTL-002,System configuration,Medium,2025-03-16
+VUL-2025-00135,GOV-001,System configuration,Medium,2025-03-17
+VUL-2025-00136,HLT-002,Insufficient Technical Documentation,Critical,2025-03-17
+VUL-2025-00137,RTL-001,Insufficient Technical Documentation,High,2025-03-17
+VUL-2025-00138,GOV-005,Insufficient Technical Documentation,Critical,2025-03-18
+VUL-2025-00139,HLT-002,Secure system,Low,2025-03-18
+VUL-2025-00140,TRN-002,Insufficient Technical Documentation,Medium,2025-03-18
+VUL-2025-00141,EDU-002,Patch management,High,2025-03-19
+VUL-2025-00142,ENR-002,System configuration,Medium,2025-03-20
+VUL-2025-00143,FIN-001,Patch management,Critical,2025-03-20
+VUL-2025-00144,GOV-004,Access control,Medium,2025-03-21
+VUL-2025-00145,EDU-001,Business continuity,Medium,2025-03-22
+VUL-2025-00146,GOV-003,Improper segmentation and segregation,Medium,2025-03-22
+VUL-2025-00147,GOV-005,Improper security control implementation,Medium,2025-03-24
+VUL-2025-00148,UTL-003,Missing security control,Medium,2025-03-24
+VUL-2025-00149,TEL-003,Improper segmentation and segregation,High,2025-03-25
+VUL-2025-00150,TRN-002,System configuration,Low,2025-03-25
+VUL-2025-00151,HLT-003,Logging,Medium,2025-03-26
+VUL-2025-00152,RTL-001,Cryptography,Medium,2025-03-26
+VUL-2025-00153,TRN-002,Error handling,Medium,2025-03-26
+VUL-2025-00154,FIN-001,Injections,High,2025-03-27
+VUL-2025-00155,GOV-001,Access control,High,2025-03-27
+VUL-2025-00156,TRN-001,Improper Session Management,Medium,2025-03-27
+VUL-2025-00157,GOV-001,Secure system,Medium,2025-03-28
+VUL-2025-00158,TEL-001,Patch management,Medium,2025-03-29
+VUL-2025-00159,TRN-001,Authentication and authorization,Medium,2025-03-30
+VUL-2025-00160,FIN-003,Improper segmentation and segregation,Critical,2025-03-31
+VUL-2025-00161,GOV-002,Encryption,Low,2025-03-31
+VUL-2025-00162,TRN-001,Improper segmentation and segregation,High,2025-03-31
+VUL-2025-00163,RTL-002,Insufficient Technical Documentation,Medium,2025-04-02
+VUL-2025-00164,UTL-001,Injections,Medium,2025-04-02
+VUL-2025-00165,EDU-003,Improper segmentation and segregation,Low,2025-04-03
+VUL-2025-00166,RTL-001,Authentication and authorization,Medium,2025-04-03
+VUL-2025-00167,UTL-001,Secure system,Low,2025-04-03
+VUL-2025-00168,GOV-001,Cryptography,Critical,2025-04-05
+VUL-2025-00169,EDU-002,Error handling,High,2025-04-06
+VUL-2025-00170,ENR-003,Cryptography,High,2025-04-06
+VUL-2025-00171,FIN-004,Insufficient Technical Documentation,Low,2025-04-06
+VUL-2025-00172,GOV-005,Improper security control implementation,Low,2025-04-06
+VUL-2025-00173,GOV-005,Improper security control implementation,Medium,2025-04-06
+VUL-2025-00174,TRN-002,Cryptography,High,2025-04-06
+VUL-2025-00175,UTL-003,Missing security control,Low,2025-04-06
+VUL-2025-00176,UTL-003,Improper hierarchical design,High,2025-04-06
+VUL-2025-00177,EDU-004,Improper security control implementation,Medium,2025-04-07
+VUL-2025-00178,FIN-002,Error handling,Medium,2025-04-07
+VUL-2025-00179,TRN-001,Improper Session Management,Medium,2025-04-07
+VUL-2025-00180,GOV-005,Improper security control implementation,Medium,2025-04-09
+VUL-2025-00181,RTL-001,Business continuity,Low,2025-04-10
+VUL-2025-00182,GOV-001,Insufficient Technical Documentation,Medium,2025-04-11
+VUL-2025-00183,FIN-002,Business continuity,Medium,2025-04-12
+VUL-2025-00184,GOV-004,Lack of high availability,Critical,2025-04-12
+VUL-2025-00185,TEL-001,Access control,Medium,2025-04-12
+VUL-2025-00186,EDU-004,Improper segmentation and segregation,Medium,2025-04-13
+VUL-2025-00187,FIN-001,Business continuity,High,2025-04-13
+VUL-2025-00188,FIN-001,Injections,High,2025-04-13
+VUL-2025-00189,HLT-003,Injections,Critical,2025-04-13
+VUL-2025-00190,ENR-002,Missing security control,High,2025-04-14
+VUL-2025-00191,GOV-005,System configuration,High,2025-04-14
+VUL-2025-00192,FIN-002,Encryption,High,2025-04-15
+VUL-2025-00193,HLT-001,Error handling,Low,2025-04-15
+VUL-2025-00194,HLT-004,Authentication and authorization,High,2025-04-15
+VUL-2025-00195,TRN-002,Insufficient Technical Documentation,Low,2025-04-15
+VUL-2025-00196,FIN-001,Authentication and authorization,Medium,2025-04-18
+VUL-2025-00197,RTL-003,Authentication and authorization,Low,2025-04-18
+VUL-2025-00198,TRN-003,Improper hierarchical design,Low,2025-04-18
+VUL-2025-00199,GOV-002,Improper security control implementation,Medium,2025-04-19
+VUL-2025-00200,GOV-004,Patch management,Low,2025-04-19
+VUL-2025-00201,GOV-005,Insufficient Technical Documentation,High,2025-04-19
+VUL-2025-00202,UTL-001,Authentication and authorization,Medium,2025-04-19
+VUL-2025-00203,GOV-004,Patch management,High,2025-04-20
+VUL-2025-00204,TRN-002,Encryption,Low,2025-04-21
+VUL-2025-00205,GOV-004,Improper segmentation and segregation,Medium,2025-04-23
+VUL-2025-00206,ENR-002,System configuration,Medium,2025-04-24
+VUL-2025-00207,RTL-002,Improper hierarchical design,High,2025-04-25
+VUL-2025-00208,EDU-001,Secure system,High,2025-04-26
+VUL-2025-00209,RTL-001,Lack of high availability,Low,2025-04-26
+VUL-2025-00210,TRN-001,Missing security control,Medium,2025-04-26
+VUL-2025-00211,GOV-006,Improper hierarchical design,Low,2025-04-27
+VUL-2025-00212,HLT-002,Authentication and authorization,High,2025-04-27
+VUL-2025-00213,TEL-001,Logging,High,2025-04-27
+VUL-2025-00214,FIN-002,Logging,Low,2025-04-28
+VUL-2025-00215,HLT-002,Insufficient Technical Documentation,Medium,2025-04-28
+VUL-2025-00216,RTL-001,Improper security control implementation,Medium,2025-04-28
+VUL-2025-00217,ENR-001,Improper security control implementation,High,2025-04-30
+VUL-2025-00218,GOV-004,Missing security control,Critical,2025-04-30
+VUL-2025-00219,FIN-002,Injections,Medium,2025-05-02
+VUL-2025-00220,UTL-002,Secure system,Medium,2025-05-03
+VUL-2025-00221,GOV-001,Logging,Low,2025-05-04
+VUL-2025-00222,GOV-002,Authentication and authorization,Medium,2025-05-04
+VUL-2025-00223,EDU-001,Logging,Medium,2025-05-05
+VUL-2025-00224,FIN-001,Improper security control implementation,High,2025-05-05
+VUL-2025-00225,EDU-001,Improper hierarchical design,High,2025-05-06
+VUL-2025-00226,FIN-001,Access control,Medium,2025-05-06
+VUL-2025-00227,GOV-004,Secure system,Critical,2025-05-06
+VUL-2025-00228,ENR-002,Improper security control implementation,High,2025-05-07
+VUL-2025-00229,GOV-002,System configuration,High,2025-05-07
+VUL-2025-00230,ENR-002,Patch management,High,2025-05-08
+VUL-2025-00231,ENR-002,Improper security control implementation,High,2025-05-09
+VUL-2025-00232,UTL-001,Authentication and authorization,Critical,2025-05-09
+VUL-2025-00233,EDU-002,Improper hierarchical design,Medium,2025-05-11
+VUL-2025-00234,HLT-004,Improper segmentation and segregation,High,2025-05-11
+VUL-2025-00235,TRN-002,Improper segmentation and segregation,Medium,2025-05-11
+VUL-2025-00236,FIN-003,Improper Session Management,Low,2025-05-12
+VUL-2025-00237,GOV-005,Error handling,Low,2025-05-12
+VUL-2025-00238,GOV-005,Cryptography,Low,2025-05-13
+VUL-2025-00239,TEL-001,Lack of high availability,Medium,2025-05-14
+VUL-2025-00240,ENR-001,Improper security control implementation,Low,2025-05-15
+VUL-2025-00241,HLT-003,Improper security control implementation,Medium,2025-05-15
+VUL-2025-00242,RTL-001,Improper Session Management,Medium,2025-05-15
+VUL-2025-00243,UTL-003,Encryption,High,2025-05-15
+VUL-2025-00244,EDU-004,Authentication and authorization,High,2025-05-16
+VUL-2025-00245,ENR-001,Hardware security,High,2025-05-16
+VUL-2025-00246,ENR-003,Missing security control,Low,2025-05-16
+VUL-2025-00247,GOV-006,Improper segmentation and segregation,Critical,2025-05-17
+VUL-2025-00248,RTL-003,Authentication and authorization,High,2025-05-17
+VUL-2025-00249,UTL-002,Error handling,Critical,2025-05-17
+VUL-2025-00250,GOV-003,Access control,Critical,2025-05-18
+VUL-2025-00251,HLT-003,Business continuity,Low,2025-05-18
+VUL-2025-00252,ENR-001,Improper security control implementation,Medium,2025-05-19
+VUL-2025-00253,GOV-001,Improper security control implementation,Low,2025-05-19
+VUL-2025-00254,HLT-002,System configuration,Medium,2025-05-20
+VUL-2025-00255,FIN-001,Improper hierarchical design,Low,2025-05-21
+VUL-2025-00256,ENR-001,Improper security control implementation,Medium,2025-05-22
+VUL-2025-00257,GOV-003,Insufficient Technical Documentation,Medium,2025-05-22
+VUL-2025-00258,EDU-004,Business continuity,High,2025-05-24
+VUL-2025-00259,FIN-003,Missing security control,Critical,2025-05-24
+VUL-2025-00260,GOV-006,Hardware security,Low,2025-05-24
+VUL-2025-00261,ENR-003,Missing security control,Critical,2025-05-26
+VUL-2025-00262,EDU-001,Improper Session Management,Medium,2025-05-27
+VUL-2025-00263,ENR-001,Insufficient Technical Documentation,High,2025-05-27
+VUL-2025-00264,FIN-003,Hardware security,High,2025-05-27
+VUL-2025-00265,HLT-002,Injections,Medium,2025-05-27
+VUL-2025-00266,UTL-001,Improper Session Management,Medium,2025-05-27
+VUL-2025-00267,TRN-001,Access control,Low,2025-05-28
+VUL-2025-00268,GOV-002,Missing security control,Medium,2025-05-29
+VUL-2025-00269,TRN-002,Encryption,High,2025-05-29
+VUL-2025-00270,UTL-002,Insufficient Technical Documentation,Critical,2025-05-29
+VUL-2025-00271,HLT-002,Authentication and authorization,High,2025-05-30
+VUL-2025-00272,ENR-001,Cryptography,Critical,2025-06-01
+VUL-2025-00273,FIN-001,Improper segmentation and segregation,Medium,2025-06-01
+VUL-2025-00274,FIN-001,Access control,Medium,2025-06-01
+VUL-2025-00275,GOV-001,Injections,Medium,2025-06-02
+VUL-2025-00276,GOV-004,Cryptography,Medium,2025-06-02
+VUL-2025-00277,ENR-001,Improper security control implementation,Low,2025-06-03
+VUL-2025-00278,FIN-002,Access control,Critical,2025-06-03
+VUL-2025-00279,TRN-002,Hardware security,Medium,2025-06-03
+VUL-2025-00280,TEL-001,Logging,Medium,2025-06-04
+VUL-2025-00281,TEL-001,Improper security control implementation,Low,2025-06-05
+VUL-2025-00282,TEL-002,Cryptography,Critical,2025-06-06
+VUL-2025-00283,GOV-002,Encryption,Medium,2025-06-07
+VUL-2025-00284,TRN-001,Improper Session Management,Low,2025-06-07
+VUL-2025-00285,UTL-003,Insufficient Technical Documentation,Medium,2025-06-07
+VUL-2025-00286,GOV-001,Missing security control,High,2025-06-08
+VUL-2025-00287,EDU-003,Improper segmentation and segregation,Medium,2025-06-09
+VUL-2025-00288,GOV-005,Error handling,High,2025-06-09
+VUL-2025-00289,RTL-001,Patch management,High,2025-06-09
+VUL-2025-00290,UTL-003,System configuration,High,2025-06-09
+VUL-2025-00291,EDU-004,Insufficient Technical Documentation,Medium,2025-06-10
+VUL-2025-00292,ENR-002,Missing security control,Critical,2025-06-10
+VUL-2025-00293,RTL-002,Access control,Critical,2025-06-10
+VUL-2025-00294,UTL-001,Secure system,High,2025-06-10
+VUL-2025-00295,FIN-002,Business continuity,Low,2025-06-11
+VUL-2025-00296,GOV-004,Patch management,Medium,2025-06-11
+VUL-2025-00297,HLT-003,Improper hierarchical design,Medium,2025-06-14
+VUL-2025-00298,HLT-003,Access control,High,2025-06-14
+VUL-2025-00299,UTL-003,System configuration,Low,2025-06-14
+VUL-2025-00300,FIN-002,Secure system,Medium,2025-06-15
+VUL-2025-00301,FIN-004,Improper hierarchical design,High,2025-06-18
+VUL-2025-00302,HLT-003,Patch management,Low,2025-06-18
+VUL-2025-00303,HLT-002,Error handling,Medium,2025-06-19
+VUL-2025-00304,TEL-002,Hardware security,Critical,2025-06-19
+VUL-2025-00305,ENR-003,Error handling,Critical,2025-06-21
+VUL-2025-00306,HLT-003,Access control,Low,2025-06-21
+VUL-2025-00307,GOV-003,Access control,Medium,2025-06-22
+VUL-2025-00308,GOV-004,Lack of high availability,Medium,2025-06-22
+VUL-2025-00309,EDU-004,Lack of high availability,Medium,2025-06-23
+VUL-2025-00310,HLT-002,Improper hierarchical design,Low,2025-06-23
+VUL-2025-00311,UTL-002,Improper segmentation and segregation,High,2025-06-23
+VUL-2025-00312,EDU-002,Patch management,Medium,2025-06-24
+VUL-2025-00313,EDU-003,Encryption,Medium,2025-06-24
+VUL-2025-00314,FIN-003,Improper segmentation and segregation,Critical,2025-06-24
+VUL-2025-00315,GOV-001,Improper Session Management,High,2025-06-24
+VUL-2025-00316,HLT-002,Improper segmentation and segregation,Medium,2025-06-24
+VUL-2025-00317,EDU-001,Improper Session Management,Medium,2025-06-25
+VUL-2025-00318,GOV-006,Logging,Medium,2025-06-25
+VUL-2025-00319,GOV-001,Access control,High,2025-06-27
+VUL-2025-00320,GOV-002,Encryption,Critical,2025-06-27
+VUL-2025-00321,UTL-001,System configuration,Low,2025-06-28
+VUL-2025-00322,UTL-003,Cryptography,Low,2025-06-28
+VUL-2025-00323,GOV-006,Improper Session Management,Low,2025-06-29
+VUL-2025-00324,ENR-002,System configuration,Critical,2025-06-30
+VUL-2025-00325,TRN-001,Encryption,Low,2025-06-30
+VUL-2025-00326,TRN-002,Hardware security,Low,2025-06-30
+VUL-2025-00327,EDU-001,Encryption,Critical,2025-07-01
+VUL-2025-00328,HLT-003,Insufficient Technical Documentation,Critical,2025-07-01
+VUL-2025-00329,RTL-001,Business continuity,Critical,2025-07-01
+VUL-2025-00330,GOV-005,Business continuity,Critical,2025-07-02
+VUL-2025-00331,FIN-001,Hardware security,High,2025-07-03
+VUL-2025-00332,GOV-002,Encryption,Medium,2025-07-03
+VUL-2025-00333,RTL-001,Improper Session Management,Medium,2025-07-03
+VUL-2025-00334,EDU-004,System configuration,Medium,2025-07-04
+VUL-2025-00335,FIN-001,Improper Session Management,Low,2025-07-04
+VUL-2025-00336,GOV-004,Secure system,Medium,2025-07-05
+VUL-2025-00337,TRN-002,Insufficient Technical Documentation,High,2025-07-05
+VUL-2025-00338,ENR-001,Cryptography,High,2025-07-06
+VUL-2025-00339,EDU-004,Encryption,Low,2025-07-07
+VUL-2025-00340,GOV-001,Encryption,Critical,2025-07-07
+VUL-2025-00341,UTL-002,Cryptography,Medium,2025-07-10
+VUL-2025-00342,EDU-004,Business continuity,High,2025-07-11
+VUL-2025-00343,FIN-001,Patch management,Medium,2025-07-12
+VUL-2025-00344,TEL-001,Patch management,High,2025-07-12
+VUL-2025-00345,GOV-001,Improper segmentation and segregation,High,2025-07-13
+VUL-2025-00346,HLT-002,Improper security control implementation,Medium,2025-07-13
+VUL-2025-00347,UTL-003,Secure system,High,2025-07-13
+VUL-2025-00348,GOV-002,Lack of high availability,High,2025-07-14
+VUL-2025-00349,GOV-005,Business continuity,Critical,2025-07-14
+VUL-2025-00350,UTL-002,Error handling,Critical,2025-07-14
+VUL-2025-00351,HLT-002,Injections,Low,2025-07-15
+VUL-2025-00352,ENR-002,System configuration,Low,2025-07-16
+VUL-2025-00353,EDU-002,Hardware security,Medium,2025-07-17
+VUL-2025-00354,HLT-002,Business continuity,Low,2025-07-18
+VUL-2025-00355,EDU-001,Secure system,Critical,2025-07-19
+VUL-2025-00356,ENR-002,Access control,High,2025-07-19
+VUL-2025-00357,HLT-003,Lack of high availability,Low,2025-07-21
+VUL-2025-00358,GOV-004,Secure system,Medium,2025-07-22
+VUL-2025-00359,RTL-001,Logging,Medium,2025-07-23
+VUL-2025-00360,HLT-003,Business continuity,Low,2025-07-24
+VUL-2025-00361,TRN-001,Improper Session Management,High,2025-07-25
+VUL-2025-00362,UTL-002,Secure system,High,2025-07-25
+VUL-2025-00363,HLT-004,Improper segmentation and segregation,Low,2025-07-26
+VUL-2025-00364,UTL-002,Improper segmentation and segregation,Medium,2025-07-26
+VUL-2025-00365,UTL-003,System configuration,High,2025-07-28
+VUL-2025-00366,GOV-006,Improper Session Management,High,2025-07-29
+VUL-2025-00367,RTL-003,Cryptography,Critical,2025-07-29
+VUL-2025-00368,RTL-003,Business continuity,High,2025-07-29
+VUL-2025-00369,HLT-002,Encryption,Critical,2025-07-30
+VUL-2025-00370,HLT-003,Cryptography,High,2025-07-30
+VUL-2025-00371,RTL-001,Access control,Medium,2025-07-30
+VUL-2025-00372,ENR-002,Patch management,Low,2025-07-31
+VUL-2025-00373,HLT-001,Business continuity,Low,2025-08-01
+VUL-2025-00374,HLT-002,Cryptography,Medium,2025-08-02
+VUL-2025-00375,FIN-002,Hardware security,High,2025-08-04
+VUL-2025-00376,EDU-001,Injections,Low,2025-08-05
+VUL-2025-00377,HLT-002,Patch management,Critical,2025-08-05
+VUL-2025-00378,ENR-002,Patch management,Low,2025-08-07
+VUL-2025-00379,FIN-001,Cryptography,Medium,2025-08-08
+VUL-2025-00380,TEL-001,Secure system,Medium,2025-08-08
+VUL-2025-00381,UTL-003,System configuration,High,2025-08-08
+VUL-2025-00382,ENR-002,Improper hierarchical design,High,2025-08-09
+VUL-2025-00383,FIN-002,Encryption,Low,2025-08-09
+VUL-2025-00384,ENR-003,Improper segmentation and segregation,Critical,2025-08-10
+VUL-2025-00385,RTL-002,Hardware security,High,2025-08-11
+VUL-2025-00386,TEL-001,Business continuity,Low,2025-08-11
+VUL-2025-00387,RTL-003,Logging,Medium,2025-08-12
+VUL-2025-00388,UTL-002,Improper hierarchical design,Critical,2025-08-12
+VUL-2025-00389,EDU-004,Lack of high availability,Medium,2025-08-13
+VUL-2025-00390,FIN-001,Hardware security,Low,2025-08-13
+VUL-2025-00391,FIN-002,Improper hierarchical design,Critical,2025-08-13
+VUL-2025-00392,GOV-005,Error handling,Medium,2025-08-14
+VUL-2025-00393,TRN-002,Hardware security,High,2025-08-14
+VUL-2025-00394,GOV-003,Cryptography,Low,2025-08-16
+VUL-2025-00395,UTL-001,Missing security control,Critical,2025-08-16
+VUL-2025-00396,UTL-001,Authentication and authorization,High,2025-08-17
+VUL-2025-00397,TEL-001,Improper Session Management,Medium,2025-08-18
+VUL-2025-00398,EDU-001,Patch management,High,2025-08-20
+VUL-2025-00399,FIN-002,Error handling,Medium,2025-08-20
+VUL-2025-00400,GOV-006,Patch management,Low,2025-08-21
+VUL-2025-00401,ENR-003,Cryptography,High,2025-08-22
+VUL-2025-00402,RTL-001,Improper hierarchical design,Medium,2025-08-24
+VUL-2025-00403,RTL-002,Improper hierarchical design,Medium,2025-08-24
+VUL-2025-00404,UTL-003,System configuration,Medium,2025-08-25
+VUL-2025-00405,UTL-001,Lack of high availability,Critical,2025-08-26
+VUL-2025-00406,GOV-001,Logging,Medium,2025-08-27
+VUL-2025-00407,TRN-003,System configuration,Medium,2025-08-27
+VUL-2025-00408,FIN-003,Error handling,Medium,2025-08-29
+VUL-2025-00409,HLT-002,System configuration,Medium,2025-08-29
+VUL-2025-00410,ENR-001,Insufficient Technical Documentation,Critical,2025-08-31
+VUL-2025-00411,UTL-001,Cryptography,Medium,2025-09-01
+VUL-2025-00412,ENR-001,Insufficient Technical Documentation,High,2025-09-04
+VUL-2025-00413,TRN-002,Improper Session Management,Low,2025-09-04
+VUL-2025-00414,EDU-003,Missing security control,Medium,2025-09-06
+VUL-2025-00415,TRN-001,Improper Session Management,Low,2025-09-07
+VUL-2025-00416,TEL-001,Lack of high availability,High,2025-09-08
+VUL-2025-00417,TRN-003,Missing security control,High,2025-09-08
+VUL-2025-00418,UTL-003,Patch management,Critical,2025-09-08
+VUL-2025-00419,ENR-002,Hardware security,High,2025-09-09
+VUL-2025-00420,TRN-002,Insufficient Technical Documentation,Medium,2025-09-10
+VUL-2025-00421,GOV-004,Improper hierarchical design,Medium,2025-09-12
+VUL-2025-00422,RTL-001,Insufficient Technical Documentation,Low,2025-09-12
+VUL-2025-00423,TRN-001,Business continuity,Critical,2025-09-12
+VUL-2025-00424,TRN-001,Business continuity,High,2025-09-12
+VUL-2025-00425,UTL-001,Patch management,Medium,2025-09-14
+VUL-2025-00426,EDU-004,Improper hierarchical design,Medium,2025-09-15
+VUL-2025-00427,EDU-004,Insufficient Technical Documentation,High,2025-09-15
+VUL-2025-00428,GOV-004,Lack of high availability,Medium,2025-09-15
+VUL-2025-00429,ENR-001,System configuration,Medium,2025-09-16
+VUL-2025-00430,ENR-001,Lack of high availability,Medium,2025-09-16
+VUL-2025-00431,GOV-002,Access control,High,2025-09-16
+VUL-2025-00432,TRN-002,Error handling,High,2025-09-16
+VUL-2025-00433,ENR-003,Encryption,Medium,2025-09-17
+VUL-2025-00434,GOV-004,Missing security control,Medium,2025-09-17
+VUL-2025-00435,EDU-001,Logging,Low,2025-09-18
+VUL-2025-00436,EDU-002,Injections,High,2025-09-18
+VUL-2025-00437,ENR-002,Patch management,High,2025-09-18
+VUL-2025-00438,TRN-003,System configuration,Medium,2025-09-18
+VUL-2025-00439,UTL-001,Improper Session Management,High,2025-09-18
+VUL-2025-00440,HLT-002,Encryption,High,2025-09-20
+VUL-2025-00441,EDU-003,Missing security control,Medium,2025-09-21
+VUL-2025-00442,ENR-002,Improper hierarchical design,Medium,2025-09-21
+VUL-2025-00443,GOV-004,Lack of high availability,Critical,2025-09-21
+VUL-2025-00444,EDU-004,System configuration,High,2025-09-22
+VUL-2025-00445,EDU-002,Insufficient Technical Documentation,High,2025-09-23
+VUL-2025-00446,GOV-004,Lack of high availability,Medium,2025-09-24
+VUL-2025-00447,ENR-003,Cryptography,Low,2025-09-25
+VUL-2025-00448,GOV-004,Cryptography,Medium,2025-09-25
+VUL-2025-00449,FIN-001,System configuration,Low,2025-09-26
+VUL-2025-00450,FIN-002,Error handling,Medium,2025-09-26
+VUL-2025-00451,HLT-003,Logging,High,2025-09-26
+VUL-2025-00452,HLT-004,System configuration,Medium,2025-09-26
+VUL-2025-00453,FIN-001,Injections,Critical,2025-09-27
+VUL-2025-00454,HLT-001,Injections,Critical,2025-09-27
+VUL-2025-00455,HLT-002,Injections,Medium,2025-09-27
+VUL-2025-00456,TRN-001,Logging,High,2025-09-27
+VUL-2025-00457,GOV-004,Business continuity,High,2025-09-28
+VUL-2025-00458,GOV-002,Logging,High,2025-09-29
+VUL-2025-00459,GOV-005,Secure system,Critical,2025-09-29
+VUL-2025-00460,UTL-003,Improper security control implementation,Low,2025-09-29
+VUL-2025-00461,GOV-002,Encryption,Low,2025-09-30
+VUL-2025-00462,GOV-005,Insufficient Technical Documentation,Low,2025-09-30
+VUL-2025-00463,FIN-001,Business continuity,Critical,2025-10-02
+VUL-2025-00464,GOV-001,Logging,High,2025-10-02
+VUL-2025-00465,GOV-002,Improper security control implementation,Low,2025-10-02
+VUL-2025-00466,GOV-005,Lack of high availability,Critical,2025-10-02
+VUL-2025-00467,HLT-003,Authentication and authorization,Medium,2025-10-02
+VUL-2025-00468,RTL-002,Improper hierarchical design,Medium,2025-10-03
+VUL-2025-00469,FIN-002,Business continuity,Low,2025-10-04
+VUL-2025-00470,HLT-002,Error handling,High,2025-10-05
+VUL-2025-00471,RTL-001,Business continuity,High,2025-10-05
+VUL-2025-00472,EDU-002,Patch management,High,2025-10-06
+VUL-2025-00473,ENR-001,Cryptography,Medium,2025-10-07
+VUL-2025-00474,FIN-002,Improper Session Management,Low,2025-10-07
+VUL-2025-00475,UTL-003,System configuration,Low,2025-10-07
+VUL-2025-00476,GOV-005,Secure system,High,2025-10-08
+VUL-2025-00477,TRN-001,System configuration,Critical,2025-10-08
+VUL-2025-00478,RTL-002,Hardware security,Low,2025-10-09
+VUL-2025-00479,UTL-001,Patch management,Critical,2025-10-09
+VUL-2025-00480,EDU-003,System configuration,Medium,2025-10-10
+VUL-2025-00481,FIN-002,Lack of high availability,High,2025-10-10
+VUL-2025-00482,GOV-003,Insufficient Technical Documentation,Critical,2025-10-10
+VUL-2025-00483,GOV-005,Insufficient Technical Documentation,High,2025-10-10
+VUL-2025-00484,EDU-001,Improper Session Management,Low,2025-10-11
+VUL-2025-00485,TRN-002,Lack of high availability,High,2025-10-13
+VUL-2025-00486,ENR-002,System configuration,High,2025-10-14
+VUL-2025-00487,GOV-005,Improper security control implementation,Low,2025-10-14
+VUL-2025-00488,FIN-001,Logging,Low,2025-10-15
+VUL-2025-00489,EDU-004,Missing security control,Critical,2025-10-16
+VUL-2025-00490,TEL-003,Improper segmentation and segregation,High,2025-10-16
+VUL-2025-00491,EDU-004,Injections,Low,2025-10-17
+VUL-2025-00492,EDU-004,Missing security control,Low,2025-10-17
+VUL-2025-00493,HLT-002,System configuration,High,2025-10-17
+VUL-2025-00494,EDU-003,Hardware security,Critical,2025-10-18
+VUL-2025-00495,ENR-002,Authentication and authorization,Low,2025-10-18
+VUL-2025-00496,GOV-005,Patch management,Medium,2025-10-18
+VUL-2025-00497,EDU-004,Cryptography,Medium,2025-10-19
+VUL-2025-00498,EDU-004,Secure system,Medium,2025-10-19
+VUL-2025-00499,HLT-001,Error handling,Critical,2025-10-21
+VUL-2025-00500,EDU-004,Missing security control,High,2025-10-22
+VUL-2025-00501,HLT-003,Improper Session Management,High,2025-10-22
+VUL-2025-00502,ENR-003,Cryptography,Medium,2025-10-24
+VUL-2025-00503,GOV-006,Improper segmentation and segregation,Medium,2025-10-24
+VUL-2025-00504,GOV-005,Authentication and authorization,Medium,2025-10-25
+VUL-2025-00505,HLT-001,System configuration,Low,2025-10-27
+VUL-2025-00506,TEL-001,Patch management,Medium,2025-10-28
+VUL-2025-00507,FIN-002,Hardware security,Low,2025-10-29
+VUL-2025-00508,GOV-004,Lack of high availability,High,2025-10-29
+VUL-2025-00509,UTL-002,Access control,Low,2025-10-29
+VUL-2025-00510,RTL-001,Improper Session Management,High,2025-10-30
+VUL-2025-00511,UTL-003,Lack of high availability,Critical,2025-10-30
+VUL-2025-00512,FIN-002,Cryptography,High,2025-10-31
+VUL-2025-00513,TEL-001,Encryption,Medium,2025-10-31
+VUL-2025-00514,EDU-004,Lack of high availability,Low,2025-11-01
+VUL-2025-00515,HLT-003,System configuration,Critical,2025-11-01
+VUL-2025-00516,HLT-003,Secure system,High,2025-11-01
+VUL-2025-00517,HLT-002,Injections,Low,2025-11-02
+VUL-2025-00518,RTL-003,Encryption,Medium,2025-11-02
+VUL-2025-00519,EDU-002,Cryptography,Critical,2025-11-03
+VUL-2025-00520,EDU-003,Missing security control,High,2025-11-03
+VUL-2025-00521,HLT-004,Error handling,Medium,2025-11-03
+VUL-2025-00522,FIN-003,Injections,High,2025-11-04
+VUL-2025-00523,UTL-003,Secure system,High,2025-11-06
+VUL-2025-00524,ENR-002,Injections,Medium,2025-11-07
+VUL-2025-00525,GOV-001,Injections,Medium,2025-11-07
+VUL-2025-00526,HLT-003,Improper Session Management,Critical,2025-11-07
+VUL-2025-00527,RTL-001,Access control,Medium,2025-11-07
+VUL-2025-00528,TRN-002,Insufficient Technical Documentation,Medium,2025-11-07
+VUL-2025-00529,TRN-002,Hardware security,High,2025-11-08
+VUL-2025-00530,ENR-002,Missing security control,Critical,2025-11-09
+VUL-2025-00531,GOV-005,Insufficient Technical Documentation,Critical,2025-11-09
+VUL-2025-00532,GOV-005,Hardware security,Low,2025-11-09
+VUL-2025-00533,GOV-001,Patch management,Critical,2025-11-10
+VUL-2025-00534,HLT-002,Hardware security,Medium,2025-11-10
+VUL-2025-00535,EDU-004,Improper hierarchical design,High,2025-11-11
+VUL-2025-00536,ENR-001,Business continuity,High,2025-11-11
+VUL-2025-00537,HLT-003,Secure system,Medium,2025-11-11
+VUL-2025-00538,FIN-001,Encryption,Medium,2025-11-13
+VUL-2025-00539,GOV-005,Insufficient Technical Documentation,Medium,2025-11-13
+VUL-2025-00540,ENR-001,Authentication and authorization,Low,2025-11-14
+VUL-2025-00541,GOV-004,Business continuity,Medium,2025-11-15
+VUL-2025-00542,HLT-002,Hardware security,Critical,2025-11-15
+VUL-2025-00543,HLT-003,Business continuity,High,2025-11-15
+VUL-2025-00544,EDU-004,Improper security control implementation,Medium,2025-11-16
+VUL-2025-00545,ENR-001,System configuration,Critical,2025-11-17
+VUL-2025-00546,FIN-003,Insufficient Technical Documentation,High,2025-11-18
+VUL-2025-00547,FIN-003,Injections,High,2025-11-18
+VUL-2025-00548,GOV-005,Secure system,Medium,2025-11-18
+VUL-2025-00549,FIN-001,Secure system,High,2025-11-19
+VUL-2025-00550,RTL-001,Cryptography,High,2025-11-19
+VUL-2025-00551,UTL-001,Error handling,Medium,2025-11-20
+VUL-2025-00552,EDU-001,Improper hierarchical design,Medium,2025-11-22
+VUL-2025-00553,EDU-004,Business continuity,High,2025-11-22
+VUL-2025-00554,ENR-003,Injections,Medium,2025-11-22
+VUL-2025-00555,GOV-004,Patch management,Medium,2025-11-22
+VUL-2025-00556,UTL-001,Business continuity,Medium,2025-11-22
+VUL-2025-00557,ENR-001,Improper Session Management,Low,2025-11-23
+VUL-2025-00558,UTL-002,Hardware security,Medium,2025-11-23
+VUL-2025-00559,EDU-002,Access control,Low,2025-11-25
+VUL-2025-00560,RTL-002,System configuration,Critical,2025-11-26
+VUL-2025-00561,TEL-001,Business continuity,Low,2025-11-26
+VUL-2025-00562,EDU-002,Hardware security,Low,2025-11-27
+VUL-2025-00563,FIN-002,Access control,Low,2025-11-27
+VUL-2025-00564,GOV-002,Error handling,High,2025-11-27
+VUL-2025-00565,RTL-002,Hardware security,Critical,2025-11-27
+VUL-2025-00566,TRN-003,System configuration,Critical,2025-11-27
+VUL-2025-00567,ENR-001,Authentication and authorization,Medium,2025-11-29
+VUL-2025-00568,GOV-002,Logging,Medium,2025-11-29
+VUL-2025-00569,GOV-004,Secure system,Medium,2025-11-29
+VUL-2025-00570,GOV-006,Hardware security,Medium,2025-11-29
+VUL-2025-00571,HLT-003,Business continuity,Medium,2025-11-29
+VUL-2025-00572,GOV-002,Improper segmentation and segregation,Critical,2025-12-01
+VUL-2025-00573,RTL-001,Cryptography,Medium,2025-12-01
+VUL-2025-00574,HLT-003,Logging,Critical,2025-12-02
+VUL-2025-00575,HLT-002,Hardware security,Medium,2025-12-03
+VUL-2025-00576,EDU-004,Insufficient Technical Documentation,Low,2025-12-04
+VUL-2025-00577,ENR-001,Cryptography,Low,2025-12-04
+VUL-2025-00578,ENR-003,Cryptography,Medium,2025-12-04
+VUL-2025-00579,GOV-002,Encryption,Low,2025-12-04
+VUL-2025-00580,HLT-004,Improper hierarchical design,Medium,2025-12-04
+VUL-2025-00581,RTL-001,Improper segmentation and segregation,High,2025-12-04
+VUL-2025-00582,EDU-001,Improper Session Management,Critical,2025-12-05
+VUL-2025-00583,GOV-005,Improper security control implementation,High,2025-12-05
+VUL-2025-00584,TRN-002,Lack of high availability,Critical,2025-12-05
+VUL-2025-00585,EDU-004,Logging,High,2025-12-06
+VUL-2025-00586,FIN-001,Improper segmentation and segregation,High,2025-12-06
+VUL-2025-00587,GOV-002,Improper security control implementation,Medium,2025-12-06
+VUL-2025-00588,GOV-003,Missing security control,High,2025-12-09
+VUL-2025-00589,TEL-001,Lack of high availability,Medium,2025-12-09
+VUL-2025-00590,UTL-001,Improper Session Management,Low,2025-12-09
+VUL-2025-00591,GOV-005,Insufficient Technical Documentation,High,2025-12-11
+VUL-2025-00592,UTL-002,Patch management,High,2025-12-11
+VUL-2025-00593,HLT-001,Authentication and authorization,Low,2025-12-12
+VUL-2025-00594,RTL-002,Access control,High,2025-12-12
+VUL-2025-00595,RTL-003,Encryption,Critical,2025-12-12
+VUL-2025-00596,UTL-001,Authentication and authorization,Low,2025-12-12
+VUL-2025-00597,FIN-001,Improper hierarchical design,High,2025-12-13
+VUL-2025-00598,HLT-003,Encryption,High,2025-12-13
+VUL-2025-00599,UTL-003,Missing security control,Low,2025-12-13
+VUL-2025-00600,TRN-002,Business continuity,Medium,2025-12-14
+VUL-2025-00601,ENR-003,Missing security control,Medium,2025-12-15
+VUL-2025-00602,HLT-002,Missing security control,Medium,2025-12-15
+VUL-2025-00603,FIN-002,Secure system,Critical,2025-12-16
+VUL-2025-00604,FIN-002,Error handling,High,2025-12-16
+VUL-2025-00605,FIN-003,Missing security control,High,2025-12-16
+VUL-2025-00606,TEL-001,Error handling,Critical,2025-12-18
+VUL-2025-00607,HLT-004,Authentication and authorization,Medium,2025-12-19
+VUL-2025-00608,HLT-003,Injections,Critical,2025-12-20
+VUL-2025-00609,TRN-002,Injections,Low,2025-12-21
+VUL-2025-00610,UTL-001,Insufficient Technical Documentation,Low,2025-12-21
+VUL-2025-00611,GOV-002,Encryption,High,2025-12-23
+VUL-2025-00612,HLT-001,System configuration,Critical,2025-12-23
+VUL-2025-00613,FIN-001,Logging,Medium,2025-12-24
+VUL-2025-00614,UTL-001,Error handling,Low,2025-12-24
+VUL-2025-00615,HLT-002,Hardware security,Medium,2025-12-25
+VUL-2025-00616,TEL-001,Lack of high availability,High,2025-12-25
+VUL-2025-00617,GOV-001,Authentication and authorization,Medium,2025-12-28
+VUL-2025-00618,HLT-002,Injections,High,2025-12-29
+VUL-2025-00619,UTL-002,System configuration,Critical,2025-12-29
+VUL-2025-00620,EDU-002,Insufficient Technical Documentation,Low,2025-12-30
+VUL-2025-00621,EDU-003,Cryptography,High,2025-12-31
+VUL-2025-00622,GOV-004,Missing security control,Medium,2025-12-31
+VUL-2026-00623,TEL-001,Cryptography,Medium,2026-01-01
+VUL-2026-00624,ENR-003,Cryptography,Critical,2026-01-03
+VUL-2026-00625,GOV-002,Cryptography,Medium,2026-01-03
+VUL-2026-00626,UTL-002,Access control,Medium,2026-01-03
+VUL-2026-00627,FIN-001,Cryptography,Critical,2026-01-04
+VUL-2026-00628,TRN-001,Improper segmentation and segregation,Medium,2026-01-04
+VUL-2026-00629,UTL-002,Patch management,High,2026-01-04
+VUL-2026-00630,ENR-001,Missing security control,Low,2026-01-05
+VUL-2026-00631,HLT-002,Hardware security,Critical,2026-01-05
+VUL-2026-00632,RTL-001,Improper Session Management,Medium,2026-01-05
+VUL-2026-00633,UTL-003,System configuration,High,2026-01-05
+VUL-2026-00634,EDU-001,Lack of high availability,Low,2026-01-06
+VUL-2026-00635,ENR-002,Missing security control,Medium,2026-01-08
+VUL-2026-00636,GOV-004,Lack of high availability,Critical,2026-01-08
+VUL-2026-00637,HLT-002,Improper security control implementation,Critical,2026-01-08
+VUL-2026-00638,GOV-004,Secure system,High,2026-01-09
+VUL-2026-00639,TEL-002,System configuration,Medium,2026-01-10
+VUL-2026-00640,TRN-003,System configuration,Critical,2026-01-10
+VUL-2026-00641,GOV-004,Hardware security,Low,2026-01-11
+VUL-2026-00642,EDU-004,Improper hierarchical design,High,2026-01-14
+VUL-2026-00643,HLT-002,Cryptography,High,2026-01-14
+VUL-2026-00644,UTL-001,Insufficient Technical Documentation,Medium,2026-01-14
+VUL-2026-00645,EDU-001,Improper hierarchical design,High,2026-01-15
+VUL-2026-00646,TRN-002,Patch management,High,2026-01-15
+VUL-2026-00647,UTL-001,Missing security control,Critical,2026-01-15
+VUL-2026-00648,EDU-001,Encryption,Medium,2026-01-16
+VUL-2026-00649,FIN-001,Injections,Medium,2026-01-16
+VUL-2026-00650,HLT-001,Missing security control,Low,2026-01-17
+VUL-2026-00651,UTL-001,System configuration,High,2026-01-18
+VUL-2026-00652,TRN-003,Secure system,High,2026-01-19
+VUL-2026-00653,EDU-004,Error handling,Medium,2026-01-20
+VUL-2026-00654,EDU-004,Lack of high availability,Medium,2026-01-20
+VUL-2026-00655,EDU-002,Error handling,Low,2026-01-21
+VUL-2026-00656,TEL-001,Patch management,Low,2026-01-21
+VUL-2026-00657,UTL-002,Encryption,High,2026-01-22
+VUL-2026-00658,RTL-001,Business continuity,Low,2026-01-24
+VUL-2026-00659,FIN-001,Injections,Medium,2026-01-26
+VUL-2026-00660,HLT-004,Hardware security,High,2026-01-27
+VUL-2026-00661,EDU-004,Error handling,Critical,2026-01-28
+VUL-2026-00662,HLT-002,Access control,Low,2026-01-30
+VUL-2026-00663,RTL-001,Hardware security,Low,2026-01-30
+VUL-2026-00664,TEL-001,Lack of high availability,Medium,2026-01-31
+VUL-2026-00665,FIN-002,Improper hierarchical design,Medium,2026-02-01
+VUL-2026-00666,GOV-005,Insufficient Technical Documentation,Low,2026-02-01
+VUL-2026-00667,UTL-001,Improper hierarchical design,Low,2026-02-01
+VUL-2026-00668,GOV-002,Encryption,Low,2026-02-02
+VUL-2026-00669,HLT-002,Business continuity,High,2026-02-02
+VUL-2026-00670,RTL-002,Patch management,Critical,2026-02-02
+VUL-2026-00671,TRN-001,Logging,Low,2026-02-02
+VUL-2026-00672,EDU-004,System configuration,Critical,2026-02-03
+VUL-2026-00673,GOV-002,Business continuity,Low,2026-02-03
+VUL-2026-00674,RTL-003,Business continuity,High,2026-02-03
+VUL-2026-00675,RTL-003,Patch management,Medium,2026-02-04
+VUL-2026-00676,GOV-002,Encryption,Low,2026-02-07
+VUL-2026-00677,UTL-002,Insufficient Technical Documentation,Medium,2026-02-09
+VUL-2026-00678,EDU-001,Improper Session Management,High,2026-02-11
+VUL-2026-00679,UTL-001,Authentication and authorization,High,2026-02-11
+VUL-2026-00680,RTL-001,System configuration,Medium,2026-02-12
+VUL-2026-00681,EDU-003,Secure system,Medium,2026-02-13
+VUL-2026-00682,GOV-001,Missing security control,Low,2026-02-13
+VUL-2026-00683,TRN-001,Encryption,High,2026-02-13
+VUL-2026-00684,ENR-001,Cryptography,High,2026-02-14
+VUL-2026-00685,GOV-005,Secure system,Critical,2026-02-14
+VUL-2026-00686,HLT-004,Access control,High,2026-02-14
+VUL-2026-00687,TEL-001,Patch management,High,2026-02-14
+VUL-2026-00688,TEL-001,Lack of high availability,High,2026-02-14
+VUL-2026-00689,EDU-004,Lack of high availability,Critical,2026-02-15
+VUL-2026-00690,EDU-002,Insufficient Technical Documentation,Medium,2026-02-16
+VUL-2026-00691,GOV-006,Secure system,Critical,2026-02-17
+VUL-2026-00692,HLT-001,Encryption,Low,2026-02-18
+VUL-2026-00693,TEL-002,Secure system,Low,2026-02-19
+VUL-2026-00694,FIN-004,Improper segmentation and segregation,Low,2026-02-21
+VUL-2026-00695,HLT-002,Hardware security,Medium,2026-02-21
+VUL-2026-00696,RTL-001,Secure system,Medium,2026-02-21
+VUL-2026-00697,HLT-003,Logging,Critical,2026-02-23
+VUL-2026-00698,RTL-001,Missing security control,Low,2026-02-24
+VUL-2026-00699,TRN-002,Hardware security,Low,2026-02-25
+VUL-2026-00700,EDU-002,Improper Session Management,Medium,2026-02-26
+VUL-2026-00701,FIN-001,Improper Session Management,Low,2026-02-26
+VUL-2026-00702,GOV-001,Improper hierarchical design,Low,2026-02-26
+VUL-2026-00703,ENR-001,Improper Session Management,Medium,2026-02-27
+VUL-2026-00704,FIN-003,Hardware security,Low,2026-02-27
+VUL-2026-00705,UTL-003,Access control,Critical,2026-02-27
+VUL-2026-00706,GOV-004,Secure system,Low,2026-02-28
+VUL-2026-00707,ENR-002,Improper security control implementation,High,2026-03-02
+VUL-2026-00708,UTL-003,Improper Session Management,Critical,2026-03-02
+VUL-2026-00709,ENR-003,Missing security control,High,2026-03-03
+VUL-2026-00710,FIN-004,Lack of high availability,Medium,2026-03-03
+VUL-2026-00711,TRN-002,Hardware security,High,2026-03-03
+VUL-2026-00712,FIN-001,Improper hierarchical design,High,2026-03-04
+VUL-2026-00713,GOV-005,Business continuity,Critical,2026-03-05
+VUL-2026-00714,TEL-001,Access control,Low,2026-03-05
+VUL-2026-00715,FIN-001,Improper Session Management,High,2026-03-06
+VUL-2026-00716,UTL-001,Improper Session Management,High,2026-03-06
+VUL-2026-00717,EDU-002,Hardware security,High,2026-03-07
+VUL-2026-00718,ENR-001,Authentication and authorization,Low,2026-03-07
+VUL-2026-00719,RTL-001,System configuration,High,2026-03-07
+VUL-2026-00720,FIN-002,Improper hierarchical design,Low,2026-03-08
+VUL-2026-00721,RTL-001,Authentication and authorization,Medium,2026-03-08
+VUL-2026-00722,GOV-002,Missing security control,High,2026-03-09
+VUL-2026-00723,GOV-004,Improper Session Management,High,2026-03-10
+VUL-2026-00724,HLT-003,Lack of high availability,Medium,2026-03-10
+VUL-2026-00725,GOV-004,Insufficient Technical Documentation,Medium,2026-03-11
+VUL-2026-00726,EDU-004,Lack of high availability,High,2026-03-12
+VUL-2026-00727,TEL-002,Logging,High,2026-03-12
+VUL-2026-00728,HLT-001,Patch management,Low,2026-03-14
+VUL-2026-00729,RTL-001,Business continuity,Medium,2026-03-14
+VUL-2026-00730,TEL-001,Lack of high availability,Medium,2026-03-14
+VUL-2026-00731,GOV-004,Hardware security,Medium,2026-03-16
+VUL-2026-00732,TRN-002,Improper Session Management,High,2026-03-16
+VUL-2026-00733,ENR-001,Injections,High,2026-03-17
+VUL-2026-00734,ENR-002,Improper hierarchical design,Medium,2026-03-17
+VUL-2026-00735,GOV-004,System configuration,Critical,2026-03-17
+VUL-2026-00736,HLT-001,Error handling,Medium,2026-03-17
+VUL-2026-00737,UTL-001,Improper hierarchical design,Medium,2026-03-20
+VUL-2026-00738,GOV-001,Cryptography,Medium,2026-03-21
+VUL-2026-00739,TRN-002,Patch management,Medium,2026-03-21
+VUL-2026-00740,GOV-004,Secure system,Medium,2026-03-22
+VUL-2026-00741,TRN-001,Encryption,Low,2026-03-22
+VUL-2026-00742,ENR-002,Access control,Critical,2026-03-23
+VUL-2026-00743,RTL-003,Missing security control,High,2026-03-24
+VUL-2026-00744,EDU-002,Missing security control,Medium,2026-03-25
+VUL-2026-00745,HLT-003,Business continuity,Critical,2026-03-25
+VUL-2026-00746,GOV-003,Logging,High,2026-03-26
+VUL-2026-00747,EDU-001,Cryptography,Critical,2026-03-27
+VUL-2026-00748,RTL-001,Improper Session Management,Medium,2026-03-28
+VUL-2026-00749,TRN-001,Authentication and authorization,Medium,2026-03-28
+VUL-2026-00750,GOV-005,Improper security control implementation,Medium,2026-03-30
+VUL-2026-00751,HLT-003,Improper hierarchical design,High,2026-03-30
+VUL-2026-00752,UTL-002,Secure system,Low,2026-03-31
+VUL-2026-00753,UTL-003,System configuration,High,2026-04-01
+VUL-2026-00754,HLT-003,Logging,Low,2026-04-02
+VUL-2026-00755,HLT-003,Logging,Low,2026-04-03
+VUL-2026-00756,TRN-001,Authentication and authorization,Medium,2026-04-03
+VUL-2026-00757,RTL-001,Encryption,High,2026-04-04
+VUL-2026-00758,RTL-003,Patch management,High,2026-04-04
+VUL-2026-00759,UTL-003,Logging,Medium,2026-04-05
+VUL-2026-00760,GOV-005,Insufficient Technical Documentation,High,2026-04-06
+VUL-2026-00761,ENR-003,Missing security control,Low,2026-04-07
+VUL-2026-00762,RTL-003,Error handling,High,2026-04-07
+VUL-2026-00763,ENR-003,System configuration,Critical,2026-04-08
+VUL-2026-00764,EDU-004,Hardware security,High,2026-04-09
+VUL-2026-00765,EDU-001,Improper Session Management,High,2026-04-10
+VUL-2026-00766,ENR-002,Improper security control implementation,Medium,2026-04-10
+VUL-2026-00767,HLT-003,Logging,High,2026-04-10
+VUL-2026-00768,ENR-002,Hardware security,High,2026-04-11
+VUL-2026-00769,FIN-004,Logging,Medium,2026-04-11
+VUL-2026-00770,GOV-005,Patch management,Medium,2026-04-11
+VUL-2026-00771,EDU-001,Patch management,High,2026-04-12
+VUL-2026-00772,ENR-001,Lack of high availability,Medium,2026-04-12
+VUL-2026-00773,FIN-001,Improper segmentation and segregation,Medium,2026-04-12
+VUL-2026-00774,RTL-001,Improper Session Management,High,2026-04-12
+VUL-2026-00775,EDU-004,Error handling,Medium,2026-04-13
+VUL-2026-00776,UTL-002,Business continuity,High,2026-04-14
+VUL-2026-00777,EDU-004,Improper hierarchical design,Low,2026-04-16
+VUL-2026-00778,GOV-004,Secure system,High,2026-04-17
+VUL-2026-00779,ENR-002,Error handling,High,2026-04-18
+VUL-2026-00780,RTL-001,Lack of high availability,High,2026-04-18
+VUL-2026-00781,EDU-004,Hardware security,Critical,2026-04-19
+VUL-2026-00782,FIN-004,Injections,Medium,2026-04-19
+VUL-2026-00783,TEL-002,Authentication and authorization,Low,2026-04-19
+VUL-2026-00784,GOV-002,Encryption,Low,2026-04-20
+VUL-2026-00785,EDU-002,Secure system,Critical,2026-04-21
+VUL-2026-00786,FIN-001,Access control,Medium,2026-04-21
+VUL-2026-00787,HLT-001,Improper segmentation and segregation,High,2026-04-21
+VUL-2026-00788,UTL-001,Authentication and authorization,High,2026-04-21
+VUL-2026-00789,ENR-002,Cryptography,High,2026-04-23
+VUL-2026-00790,UTL-003,System configuration,High,2026-04-23
+VUL-2026-00791,HLT-002,Improper security control implementation,Medium,2026-04-24
+VUL-2026-00792,RTL-001,Hardware security,Low,2026-04-24
+VUL-2026-00793,GOV-003,Improper hierarchical design,High,2026-04-25
+VUL-2026-00794,HLT-003,Logging,Critical,2026-04-25
+VUL-2026-00795,UTL-003,Encryption,Medium,2026-04-25
+VUL-2026-00796,EDU-001,Cryptography,Low,2026-04-26
+VUL-2026-00797,TRN-002,Insufficient Technical Documentation,High,2026-04-26
+VUL-2026-00798,GOV-003,Patch management,Medium,2026-04-28
+VUL-2026-00799,HLT-003,Logging,High,2026-04-28
+VUL-2026-00800,UTL-001,Missing security control,High,2026-04-29
+VUL-2026-00801,FIN-003,Lack of high availability,Medium,2026-04-30
+VUL-2026-00802,UTL-003,Improper hierarchical design,Medium,2026-05-01
+VUL-2026-00803,ENR-001,Hardware security,Low,2026-05-02
+VUL-2026-00804,FIN-002,Access control,Low,2026-05-02
+VUL-2026-00805,FIN-003,Patch management,Medium,2026-05-02
+VUL-2026-00806,GOV-004,Lack of high availability,Low,2026-05-02
+VUL-2026-00807,UTL-001,Improper Session Management,High,2026-05-02
+VUL-2026-00808,GOV-002,Encryption,High,2026-05-03
+VUL-2026-00809,GOV-003,Error handling,Low,2026-05-03
+VUL-2026-00810,GOV-005,Improper security control implementation,Critical,2026-05-04
+VUL-2026-00811,HLT-003,Business continuity,Medium,2026-05-05
+VUL-2026-00812,RTL-001,Lack of high availability,High,2026-05-05
+VUL-2026-00813,ENR-003,Cryptography,High,2026-05-06
+VUL-2026-00814,GOV-001,System configuration,High,2026-05-06
+VUL-2026-00815,HLT-003,Insufficient Technical Documentation,High,2026-05-08
+VUL-2026-00816,EDU-003,Missing security control,Low,2026-05-09
+VUL-2026-00817,ENR-003,Missing security control,High,2026-05-09
+VUL-2026-00818,FIN-002,Missing security control,Medium,2026-05-09
+VUL-2026-00819,UTL-001,Improper Session Management,Critical,2026-05-09
+VUL-2026-00820,FIN-002,Improper security control implementation,Medium,2026-05-10
+VUL-2026-00821,UTL-003,Business continuity,High,2026-05-11
+VUL-2026-00822,EDU-001,Cryptography,Medium,2026-05-12
+VUL-2026-00823,FIN-002,Access control,High,2026-05-12
+VUL-2026-00824,UTL-003,Business continuity,Critical,2026-05-12
+VUL-2026-00825,GOV-001,Improper hierarchical design,Low,2026-05-13
+VUL-2026-00826,EDU-004,Cryptography,Medium,2026-05-14
+VUL-2026-00827,ENR-002,Insufficient Technical Documentation,Low,2026-05-14
+VUL-2026-00828,FIN-001,Access control,Low,2026-05-16
+VUL-2026-00829,GOV-004,Cryptography,Medium,2026-05-18
+VUL-2026-00830,GOV-001,Patch management,Critical,2026-05-19
+VUL-2026-00831,TEL-001,Business continuity,Critical,2026-05-19
+VUL-2026-00832,GOV-005,System configuration,Critical,2026-05-20
+VUL-2026-00833,GOV-002,Secure system,High,2026-05-21
+VUL-2026-00834,TRN-001,Missing security control,Medium,2026-05-21
+VUL-2026-00835,UTL-003,Hardware security,High,2026-05-21
+VUL-2026-00836,EDU-001,Insufficient Technical Documentation,High,2026-05-22
+VUL-2026-00837,GOV-002,Improper segmentation and segregation,Medium,2026-05-22
+VUL-2026-00838,HLT-003,Hardware security,High,2026-05-23
+VUL-2026-00839,TEL-001,Patch management,High,2026-05-23
+VUL-2026-00840,TRN-001,Business continuity,Medium,2026-05-23
+VUL-2026-00841,EDU-004,Cryptography,Critical,2026-05-24
+VUL-2026-00842,EDU-004,Hardware security,High,2026-05-24
+VUL-2026-00843,RTL-003,Logging,High,2026-05-24
+VUL-2026-00844,GOV-001,Improper segmentation and segregation,High,2026-05-25
+VUL-2026-00845,GOV-001,Improper segmentation and segregation,Critical,2026-05-25
+VUL-2026-00846,UTL-001,Authentication and authorization,Critical,2026-05-25
+VUL-2026-00847,GOV-001,Improper Session Management,High,2026-05-26
+VUL-2026-00848,GOV-002,Cryptography,Medium,2026-05-26
+VUL-2026-00849,GOV-005,Injections,Critical,2026-05-26
+VUL-2026-00850,UTL-002,Encryption,Low,2026-05-26
+VUL-2026-00851,FIN-004,Improper segmentation and segregation,Low,2026-05-27
+VUL-2026-00852,RTL-002,Improper security control implementation,Low,2026-05-27
+VUL-2026-00853,HLT-001,Improper Session Management,Medium,2026-05-28
+VUL-2026-00854,RTL-001,Access control,High,2026-05-28
+VUL-2026-00855,ENR-001,Error handling,Medium,2026-05-29
+VUL-2026-00856,FIN-002,Improper hierarchical design,Medium,2026-05-29
+VUL-2026-00857,HLT-002,Improper segmentation and segregation,Medium,2026-05-30
+VUL-2026-00858,EDU-004,Lack of high availability,Medium,2026-05-31
+VUL-2026-00859,TRN-002,Encryption,Low,2026-05-31
+VUL-2026-00860,UTL-001,Logging,High,2026-05-31
+VUL-2026-00861,FIN-003,Injections,Low,2026-06-01
+VUL-2026-00862,HLT-001,Patch management,High,2026-06-01
+VUL-2026-00863,HLT-003,Authentication and authorization,Low,2026-06-01
+VUL-2026-00864,HLT-003,Business continuity,Low,2026-06-03
+VUL-2026-00865,RTL-001,Patch management,High,2026-06-03
+VUL-2026-00866,GOV-002,Missing security control,High,2026-06-05
+VUL-2026-00867,GOV-005,Encryption,High,2026-06-05
+VUL-2026-00868,EDU-004,Lack of high availability,Medium,2026-06-06
+VUL-2026-00869,HLT-002,Insufficient Technical Documentation,Medium,2026-06-06
+VUL-2026-00870,EDU-001,Access control,High,2026-06-07
+VUL-2026-00871,EDU-001,Logging,High,2026-06-07
+VUL-2026-00872,ENR-002,Authentication and authorization,Medium,2026-06-07
+VUL-2026-00873,GOV-005,Access control,Low,2026-06-08
+VUL-2026-00874,TRN-001,Improper hierarchical design,High,2026-06-08
+VUL-2026-00875,UTL-001,Error handling,High,2026-06-08
+VUL-2026-00876,UTL-001,Hardware security,Low,2026-06-08
+VUL-2026-00877,HLT-002,Error handling,High,2026-06-09
+VUL-2026-00878,HLT-003,Logging,Low,2026-06-09
+VUL-2026-00879,FIN-001,Injections,High,2026-06-10
+VUL-2026-00880,HLT-003,Insufficient Technical Documentation,Medium,2026-06-10
+VUL-2026-00881,GOV-003,Patch management,Medium,2026-06-11
+VUL-2026-00882,RTL-001,Patch management,Critical,2026-06-11
+VUL-2026-00883,FIN-002,Patch management,Medium,2026-06-12
+VUL-2026-00884,GOV-001,Improper security control implementation,High,2026-06-12
+VUL-2026-00885,GOV-002,Encryption,Critical,2026-06-13
+VUL-2026-00886,ENR-001,Authentication and authorization,Medium,2026-06-14
+VUL-2026-00887,GOV-004,Lack of high availability,Medium,2026-06-14
+VUL-2026-00888,EDU-001,Improper Session Management,Medium,2026-06-15
+VUL-2026-00889,ENR-002,Insufficient Technical Documentation,Low,2026-06-15
+VUL-2026-00890,GOV-005,Insufficient Technical Documentation,Medium,2026-06-15
+VUL-2026-00891,HLT-002,Logging,Medium,2026-06-17
+VUL-2026-00892,UTL-003,Business continuity,High,2026-06-17
+VUL-2026-00893,HLT-001,Access control,High,2026-06-18
+VUL-2026-00894,FIN-003,Authentication and authorization,High,2026-06-19
+VUL-2026-00895,GOV-006,System configuration,High,2026-06-19
+VUL-2026-00896,UTL-003,Improper hierarchical design,Critical,2026-06-20
+VUL-2026-00897,GOV-003,Logging,Medium,2026-06-23
+VUL-2026-00898,GOV-004,System configuration,High,2026-06-23
+VUL-2026-00899,UTL-003,Patch management,Medium,2026-06-23
+VUL-2026-00900,GOV-004,Authentication and authorization,High,2026-06-24
+VUL-2026-00901,TEL-001,Lack of high availability,High,2026-06-25
+VUL-2026-00902,EDU-004,Improper hierarchical design,Low,2026-06-26
+VUL-2026-00903,FIN-002,Cryptography,High,2026-06-28
+VUL-2026-00904,GOV-006,Improper segmentation and segregation,Critical,2026-06-30
+VUL-2026-00905,RTL-002,Secure system,Medium,2026-06-30
+VUL-2026-00906,TEL-001,Injections,Low,2026-07-01
+VUL-2026-00907,TRN-001,Missing security control,High,2026-07-01
+VUL-2026-00908,EDU-004,Encryption,Medium,2026-07-02
+VUL-2026-00909,RTL-001,Improper segmentation and segregation,Critical,2026-07-02
+VUL-2026-00910,FIN-002,Lack of high availability,Medium,2026-07-03
+VUL-2026-00911,GOV-004,Lack of high availability,High,2026-07-04
+VUL-2026-00912,HLT-002,Logging,Medium,2026-07-04
+VUL-2026-00913,HLT-002,Error handling,Medium,2026-07-04
+VUL-2026-00914,GOV-002,Encryption,High,2026-07-05
+VUL-2026-00915,RTL-003,Secure system,High,2026-07-06
+VUL-2026-00916,EDU-002,Hardware security,High,2026-07-07
+VUL-2026-00917,GOV-004,Improper Session Management,Critical,2026-07-07
+VUL-2026-00918,TRN-003,System configuration,Critical,2026-07-07
+VUL-2026-00919,FIN-003,System configuration,High,2026-07-08
+VUL-2026-00920,GOV-003,Improper Session Management,High,2026-07-08
+VUL-2026-00921,HLT-002,Insufficient Technical Documentation,High,2026-07-08
+VUL-2026-00922,GOV-002,Cryptography,Medium,2026-07-09
+VUL-2026-00923,TRN-002,Insufficient Technical Documentation,High,2026-07-09
+VUL-2026-00924,TRN-003,Encryption,Medium,2026-07-09
+VUL-2026-00925,EDU-004,Lack of high availability,High,2026-07-10
+VUL-2026-00926,TRN-002,Insufficient Technical Documentation,Critical,2026-07-10
+VUL-2026-00927,FIN-003,System configuration,Critical,2026-07-11
+VUL-2026-00928,HLT-001,Error handling,Critical,2026-07-11
+VUL-2026-00929,HLT-003,Encryption,Low,2026-07-12
+VUL-2026-00930,GOV-001,Patch management,Critical,2026-07-13
+VUL-2026-00931,RTL-001,System configuration,Medium,2026-07-13
+VUL-2026-00932,EDU-001,Lack of high availability,Critical,2026-07-14
+VUL-2026-00933,FIN-001,Cryptography,High,2026-07-14
+VUL-2026-00934,FIN-001,Injections,Medium,2026-07-14
+VUL-2026-00935,GOV-002,Secure system,High,2026-07-14
+VUL-2026-00936,HLT-003,Error handling,Medium,2026-07-14
+VUL-2026-00937,EDU-001,Access control,High,2026-07-16
+VUL-2026-00938,FIN-003,Access control,Medium,2026-07-16
+VUL-2026-00939,HLT-003,Missing security control,High,2026-07-16
+VUL-2026-00940,UTL-003,Encryption,High,2026-07-16
+VUL-2026-00941,UTL-003,System configuration,Low,2026-07-17
+VUL-2026-00942,FIN-002,Encryption,High,2026-07-18
+VUL-2026-00943,HLT-002,System configuration,Critical,2026-07-18
+VUL-2026-00944,RTL-001,Cryptography,Low,2026-07-19
+VUL-2026-00945,TRN-001,Business continuity,Medium,2026-07-19
+VUL-2026-00946,HLT-003,Insufficient Technical Documentation,Low,2026-07-20
+VUL-2026-00947,ENR-001,Improper hierarchical design,Medium,2026-07-22
+VUL-2026-00948,GOV-004,Secure system,Low,2026-07-22
+VUL-2026-00949,RTL-001,Improper Session Management,Critical,2026-07-22
+VUL-2026-00950,UTL-001,Improper hierarchical design,Medium,2026-07-23
+VUL-2026-00951,FIN-003,Insufficient Technical Documentation,Medium,2026-07-24
+VUL-2026-00952,RTL-001,Access control,Medium,2026-07-24
+VUL-2026-00953,RTL-003,Error handling,Medium,2026-07-24
+VUL-2026-00954,TRN-001,Access control,High,2026-07-25
+VUL-2026-00955,GOV-005,Injections,Low,2026-07-26
+VUL-2026-00956,RTL-001,Improper Session Management,Medium,2026-07-26
+VUL-2026-00957,GOV-004,Secure system,High,2026-07-27
+VUL-2026-00958,GOV-005,Patch management,Medium,2026-07-27
+VUL-2026-00959,GOV-003,Patch management,Low,2026-07-28
+VUL-2026-00960,TEL-001,Access control,Medium,2026-07-28
+VUL-2026-00961,EDU-001,Improper Session Management,Medium,2026-07-29
+VUL-2026-00962,EDU-004,Lack of high availability,Medium,2026-07-29
+VUL-2026-00963,FIN-001,Secure system,Low,2026-07-30
+VUL-2026-00964,RTL-001,Improper Session Management,High,2026-07-30
+VUL-2026-00965,UTL-001,Injections,Critical,2026-07-30
+VUL-2026-00966,GOV-003,Authentication and authorization,Critical,2026-08-01
+VUL-2026-00967,RTL-003,Patch management,Critical,2026-08-01
+VUL-2026-00968,ENR-003,Cryptography,Low,2026-08-02
+VUL-2026-00969,ENR-003,Cryptography,Medium,2026-08-02
+VUL-2026-00970,HLT-002,Business continuity,Critical,2026-08-02
+VUL-2026-00971,FIN-001,Error handling,Critical,2026-08-03
+VUL-2026-00972,GOV-002,Encryption,Low,2026-08-04
+VUL-2026-00973,TRN-002,Hardware security,High,2026-08-04
+VUL-2026-00974,UTL-003,System configuration,Medium,2026-08-04
+VUL-2026-00975,ENR-002,Hardware security,High,2026-08-05
+VUL-2026-00976,FIN-004,Improper segmentation and segregation,Critical,2026-08-05
+VUL-2026-00977,RTL-001,Error handling,Low,2026-08-06
+VUL-2026-00978,TEL-002,Authentication and authorization,High,2026-08-08
+VUL-2026-00979,TEL-003,System configuration,Low,2026-08-08
+VUL-2026-00980,FIN-003,Hardware security,Critical,2026-08-09
+VUL-2026-00981,HLT-001,Injections,Medium,2026-08-09
+VUL-2026-00982,HLT-002,Hardware security,High,2026-08-09
+VUL-2026-00983,HLT-001,Error handling,High,2026-08-10
+VUL-2026-00984,EDU-001,Secure system,Low,2026-08-11
+VUL-2026-00985,TRN-001,Improper segmentation and segregation,Low,2026-08-11
+VUL-2026-00986,UTL-003,Error handling,Critical,2026-08-11
+VUL-2026-00987,GOV-001,Access control,High,2026-08-12
+VUL-2026-00988,GOV-003,Cryptography,High,2026-08-12
+VUL-2026-00989,TRN-002,Authentication and authorization,High,2026-08-13
+VUL-2026-00990,GOV-005,Improper hierarchical design,Medium,2026-08-14
+VUL-2026-00991,FIN-002,Patch management,Low,2026-08-15
+VUL-2026-00992,EDU-002,Logging,High,2026-08-16
+VUL-2026-00993,GOV-004,Improper segmentation and segregation,Critical,2026-08-16
+VUL-2026-00994,UTL-002,Logging,Low,2026-08-16
+VUL-2026-00995,EDU-001,Improper security control implementation,High,2026-08-17
+VUL-2026-00996,ENR-003,Missing security control,Critical,2026-08-20
+VUL-2026-00997,GOV-002,Improper security control implementation,High,2026-08-20
+VUL-2026-00998,GOV-005,Insufficient Technical Documentation,Low,2026-08-21
+VUL-2026-00999,UTL-001,Missing security control,Medium,2026-08-21
+VUL-2026-01000,GOV-002,Improper segmentation and segregation,Medium,2026-08-23
+VUL-2026-01001,HLT-004,Authentication and authorization,Low,2026-08-23
+VUL-2026-01002,RTL-002,Patch management,High,2026-08-23
+VUL-2026-01003,TRN-002,Missing security control,Medium,2026-08-24
+VUL-2026-01004,ENR-003,Cryptography,Medium,2026-08-25
+VUL-2026-01005,TRN-003,System configuration,Low,2026-08-25
+VUL-2026-01006,HLT-002,Injections,Low,2026-08-26
+VUL-2026-01007,ENR-002,System configuration,Medium,2026-08-28
+VUL-2026-01008,GOV-002,Logging,Medium,2026-08-28
+VUL-2026-01009,GOV-004,Error handling,Critical,2026-08-28
+VUL-2026-01010,HLT-004,Improper Session Management,Medium,2026-08-28
+VUL-2026-01011,EDU-002,Access control,Medium,2026-08-29
+VUL-2026-01012,FIN-001,Improper hierarchical design,Medium,2026-08-29
+VUL-2026-01013,HLT-003,Patch management,Medium,2026-08-29
+VUL-2026-01014,EDU-004,Error handling,Medium,2026-08-30
+VUL-2026-01015,FIN-003,Improper segmentation and segregation,Low,2026-08-30
+VUL-2026-01016,UTL-002,Improper Session Management,Medium,2026-08-30
+VUL-2026-01017,EDU-001,Lack of high availability,Critical,2026-08-31
+VUL-2026-01018,EDU-001,Improper Session Management,High,2026-08-31
+VUL-2026-01019,TEL-003,Business continuity,Critical,2026-08-31
+VUL-2026-01020,HLT-003,Improper security control implementation,Medium,2026-09-01
+VUL-2026-01021,RTL-001,Improper segmentation and segregation,Medium,2026-09-01
+VUL-2026-01022,UTL-001,Encryption,High,2026-09-01
+VUL-2026-01023,EDU-002,Secure system,Medium,2026-09-02
+VUL-2026-01024,ENR-002,Improper security control implementation,Medium,2026-09-04
+VUL-2026-01025,GOV-001,Encryption,High,2026-09-05
+VUL-2026-01026,HLT-003,Improper security control implementation,Medium,2026-09-05
+VUL-2026-01027,TEL-002,Authentication and authorization,Critical,2026-09-05
+VUL-2026-01028,ENR-002,Improper security control implementation,High,2026-09-06
+VUL-2026-01029,ENR-001,Error handling,Critical,2026-09-07
+VUL-2026-01030,ENR-002,Improper security control implementation,Medium,2026-09-07
+VUL-2026-01031,FIN-001,Hardware security,Critical,2026-09-08
+VUL-2026-01032,GOV-004,Error handling,Low,2026-09-08
+VUL-2026-01033,UTL-001,Authentication and authorization,Medium,2026-09-08
+VUL-2026-01034,GOV-003,Patch management,Low,2026-09-09
+VUL-2026-01035,TRN-003,Secure system,High,2026-09-10
+VUL-2026-01036,EDU-004,Lack of high availability,High,2026-09-11
+VUL-2026-01037,EDU-001,Logging,Medium,2026-09-12
+VUL-2026-01038,FIN-002,Improper hierarchical design,Low,2026-09-12
+VUL-2026-01039,GOV-004,Improper segmentation and segregation,High,2026-09-12
+VUL-2026-01040,TEL-001,Encryption,Critical,2026-09-12
+VUL-2026-01041,UTL-002,Improper security control implementation,Medium,2026-09-12
+VUL-2026-01042,GOV-004,Access control,Low,2026-09-13
+VUL-2026-01043,TEL-001,Authentication and authorization,Critical,2026-09-14
+VUL-2026-01044,EDU-004,Authentication and authorization,Medium,2026-09-15
+VUL-2026-01045,RTL-001,Access control,Critical,2026-09-15
+VUL-2026-01046,EDU-004,Missing security control,Medium,2026-09-16
+VUL-2026-01047,EDU-004,Business continuity,High,2026-09-16
+VUL-2026-01048,GOV-003,Improper Session Management,Medium,2026-09-16
+VUL-2026-01049,HLT-001,Improper security control implementation,Critical,2026-09-16
+VUL-2026-01050,HLT-002,Injections,Low,2026-09-16
+VUL-2026-01051,EDU-001,Insufficient Technical Documentation,Medium,2026-09-17
+VUL-2026-01052,UTL-003,Error handling,Critical,2026-09-17
+VUL-2026-01053,HLT-003,Improper security control implementation,Low,2026-09-18
+VUL-2026-01054,EDU-001,Access control,Medium,2026-09-19
+VUL-2026-01055,GOV-002,Cryptography,High,2026-09-19
+VUL-2026-01056,HLT-002,Hardware security,Critical,2026-09-19
+VUL-2026-01057,UTL-002,Logging,Low,2026-09-19
+VUL-2026-01058,UTL-003,Business continuity,High,2026-09-20
+VUL-2026-01059,UTL-003,Improper segmentation and segregation,High,2026-09-20
+VUL-2026-01060,EDU-001,Patch management,Critical,2026-09-21
+VUL-2026-01061,FIN-001,Insufficient Technical Documentation,Medium,2026-09-22
+VUL-2026-01062,EDU-003,Secure system,Medium,2026-09-23
+VUL-2026-01063,ENR-002,Improper security control implementation,High,2026-09-23
+VUL-2026-01064,EDU-002,Patch management,Medium,2026-09-24
+VUL-2026-01065,HLT-002,Business continuity,Medium,2026-09-24
+VUL-2026-01066,HLT-002,Injections,Low,2026-09-24
+VUL-2026-01067,RTL-003,Insufficient Technical Documentation,Medium,2026-09-24
+VUL-2026-01068,UTL-001,Business continuity,Low,2026-09-25
+VUL-2026-01069,GOV-005,Missing security control,Low,2026-09-26
+VUL-2026-01070,TRN-001,Logging,High,2026-09-26
+VUL-2026-01071,EDU-004,Lack of high availability,High,2026-09-29
+VUL-2026-01072,HLT-001,Error handling,High,2026-09-29
+VUL-2026-01073,FIN-001,Logging,High,2026-09-30
+VUL-2026-01074,UTL-001,Hardware security,Medium,2026-09-30
+VUL-2026-01075,HLT-004,Logging,High,2026-10-01
+VUL-2026-01076,RTL-001,Cryptography,Medium,2026-10-01
+VUL-2026-01077,HLT-002,Encryption,Critical,2026-10-02
+VUL-2026-01078,UTL-001,Secure system,Medium,2026-10-02
+VUL-2026-01079,GOV-004,Injections,Medium,2026-10-04
+VUL-2026-01080,TRN-001,Encryption,Medium,2026-10-04
+VUL-2026-01081,ENR-002,System configuration,Medium,2026-10-05
+VUL-2026-01082,HLT-001,Patch management,Low,2026-10-05
+VUL-2026-01083,HLT-002,Improper security control implementation,Low,2026-10-05
+VUL-2026-01084,EDU-001,Error handling,Medium,2026-10-07
+VUL-2026-01085,EDU-004,Improper Session Management,Low,2026-10-07
+VUL-2026-01086,FIN-003,Patch management,High,2026-10-07
+VUL-2026-01087,EDU-004,Improper hierarchical design,Medium,2026-10-08
+VUL-2026-01088,HLT-002,Hardware security,Low,2026-10-08
+VUL-2026-01089,ENR-001,Access control,Low,2026-10-09
+VUL-2026-01090,UTL-003,Cryptography,Medium,2026-10-09
+VUL-2026-01091,EDU-004,Access control,Medium,2026-10-10
+VUL-2026-01092,HLT-001,Logging,Medium,2026-10-10
+VUL-2026-01093,EDU-001,Business continuity,Medium,2026-10-11
+VUL-2026-01094,GOV-002,Encryption,High,2026-10-11
+VUL-2026-01095,GOV-004,Improper Session Management,Low,2026-10-11
+VUL-2026-01096,HLT-001,Hardware security,Medium,2026-10-12
+VUL-2026-01097,TEL-001,Access control,Low,2026-10-13
+VUL-2026-01098,ENR-003,Missing security control,High,2026-10-14
+VUL-2026-01099,RTL-001,Improper segmentation and segregation,Medium,2026-10-14
+VUL-2026-01100,TEL-001,Encryption,Low,2026-10-14
+VUL-2026-01101,EDU-004,Lack of high availability,High,2026-10-15
+VUL-2026-01102,EDU-004,Error handling,High,2026-10-16
+VUL-2026-01103,TEL-001,Access control,Medium,2026-10-17
+VUL-2026-01104,ENR-001,Improper security control implementation,Critical,2026-10-18
+VUL-2026-01105,FIN-004,Improper segmentation and segregation,Low,2026-10-18
+VUL-2026-01106,UTL-001,Authentication and authorization,Medium,2026-10-18
+VUL-2026-01107,UTL-003,Injections,Low,2026-10-19
+VUL-2026-01108,EDU-004,Improper segmentation and segregation,Low,2026-10-20
+VUL-2026-01109,HLT-003,Cryptography,Medium,2026-10-20
+VUL-2026-01110,RTL-001,Patch management,Low,2026-10-20
+VUL-2026-01111,EDU-004,Lack of high availability,Low,2026-10-21
+VUL-2026-01112,FIN-002,Insufficient Technical Documentation,Medium,2026-10-21
+VUL-2026-01113,GOV-002,Patch management,Medium,2026-10-21
+VUL-2026-01114,ENR-003,Secure system,Low,2026-10-23
+VUL-2026-01115,EDU-002,Authentication and authorization,High,2026-10-24
+VUL-2026-01116,FIN-002,Lack of high availability,High,2026-10-24
+VUL-2026-01117,FIN-002,Improper Session Management,High,2026-10-24
+VUL-2026-01118,GOV-002,Encryption,High,2026-10-26
+VUL-2026-01119,GOV-002,Improper hierarchical design,Medium,2026-10-26
+VUL-2026-01120,TEL-001,Cryptography,High,2026-10-27
+VUL-2026-01121,HLT-002,Hardware security,Low,2026-10-29
+VUL-2026-01122,TRN-002,Improper hierarchical design,High,2026-10-29
+VUL-2026-01123,UTL-001,Improper hierarchical design,High,2026-10-29
+VUL-2026-01124,HLT-001,Injections,High,2026-10-30
